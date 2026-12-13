@@ -1,0 +1,107 @@
+{% extends "base.html" %}
+{% load crispy_forms_filters predictlab %}
+{% block title %}{{ dataset.name }} · PredictLab{% endblock %}
+{% block content %}
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-start mb-3">
+    <div>
+      <h1 class="h3 mb-1">{{ dataset.name }} {% include "core/_status.html" with object=dataset %}</h1>
+      {% if dataset.is_completed %}
+        <p class="text-secondary mb-0">{{ dataset.row_count|number }} rows, {{ dataset.column_count }} columns</p>
+      {% endif %}
+    </div>
+    <div class="d-flex flex-wrap gap-2">
+      {% if dataset.is_completed %}
+        <a class="btn btn-primary" href="{% url 'ml:wizard_target' dataset.pk %}">New prediction model</a>
+        {% if active_model %}<a class="btn btn-outline-primary" href="{% url 'predictions:single' active_model.pk %}">Predict with active model</a>{% endif %}
+        <a class="btn btn-outline-primary" href="{% url 'forecasting:create' dataset.pk %}">New forecast</a>
+      {% endif %}
+      <a class="btn btn-outline-danger" href="{% url 'datasets:delete' dataset.pk %}">Delete</a>
+    </div>
+  </div>
+
+  {% if dataset.is_in_progress %}
+    <div class="alert alert-info">Reading the file and analysing its columns. This page refreshes by itself.</div>
+  {% elif dataset.is_failed %}
+    <div class="alert alert-danger">
+      <p>{{ dataset.error_message }}</p>
+      <a class="alert-link" href="{% url 'datasets:upload' %}">Upload another file</a>
+    </div>
+  {% else %}
+    <ul class="nav nav-tabs mb-3">
+      {% for key, label in sections.items %}
+        <li class="nav-item">
+          <a class="nav-link {% if key == section %}active{% endif %}" href="?section={{ key }}">{{ label }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+
+    {% if section == "preview" %}
+      <div class="card mb-3"><div class="table-responsive">
+        <table class="table table-sm table-striped mb-0">
+          <thead><tr>{% for name in header %}<th>{{ name }}</th>{% endfor %}</tr></thead>
+          <tbody>
+            {% for row in rows %}<tr>{% for value in row %}<td>{{ value }}</td>{% endfor %}</tr>{% endfor %}
+          </tbody>
+        </table>
+      </div></div>
+      {% include "core/_pagination.html" %}
+    {% elif section == "columns" %}
+      <div class="card"><div class="table-responsive">
+        <table class="table mb-0">
+          <thead><tr><th>Column</th><th>Type</th><th>Stored as</th><th class="text-end">Missing</th><th class="text-end">Distinct values</th><th>Notes</th></tr></thead>
+          <tbody>
+            {% for column in columns %}
+              <tr>
+                <td>{{ column.name }}</td>
+                <td>{{ column.kind }}</td>
+                <td><code>{{ column.dtype }}</code></td>
+                <td class="text-end">{{ column.null_count|number }}</td>
+                <td class="text-end">{{ column.unique_count|number }}</td>
+                <td>
+                  {% if column.is_id_like %}Identifier, left out of models by default{% elif column.is_constant %}Same value everywhere{% endif %}
+                </td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div></div>
+    {% else %}
+      <h2 class="h5">Distributions</h2>
+      {% if charts.distributions %}
+        {% include "core/_chart.html" with chart=charts.distributions %}
+      {% else %}
+        <p>There are no number or category columns to draw.</p>
+      {% endif %}
+      <h2 class="h5">Correlation</h2>
+      {% if charts.correlation %}
+        <form method="get" class="row g-2 align-items-end mb-3">
+          <input type="hidden" name="section" value="charts">
+          <div class="col-auto">
+            <label class="form-label" for="id_target">Target column</label>
+            <select class="form-select" name="target" id="id_target">
+              {% for value, label in target_form.fields.target.choices %}
+                <option value="{{ value }}" {% if value == target_form.initial.target %}selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="col-auto"><button class="btn btn-outline-primary" type="submit">Show</button></div>
+        </form>
+        {% include "core/_chart.html" with chart=charts.correlation %}
+      {% else %}
+        <p>At least two number columns are needed to compare columns.</p>
+      {% endif %}
+    {% endif %}
+
+    {% if jobs %}
+      <h2 class="h5 mt-4">Recent training</h2>
+      <ul class="list-group">
+        {% for job in jobs %}
+          <li class="list-group-item d-flex justify-content-between">
+            <a href="{{ job.get_absolute_url }}">Predict {{ job.target_column }}</a>
+            {% include "core/_status.html" with object=job %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endif %}
+{% endblock %}

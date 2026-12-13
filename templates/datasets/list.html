@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% load predictlab %}
+{% block title %}Datasets · PredictLab{% endblock %}
+{% block content %}
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="h3 mb-0">Datasets</h1>
+    <a class="btn btn-primary" href="{% url 'datasets:upload' %}">Upload dataset</a>
+  </div>
+  {% if dataset_list %}
+    <div class="card mb-3"><div class="table-responsive">
+      <table class="table table-hover align-middle mb-0">
+        <thead><tr><th>Name</th><th>Status</th><th class="text-end">Rows</th><th class="text-end">Columns</th><th>Uploaded</th></tr></thead>
+        <tbody>
+          {% for dataset in dataset_list %}
+            <tr>
+              <td class="wrap"><a href="{{ dataset.get_absolute_url }}">{{ dataset.name }}</a></td>
+              <td>{% include "core/_status.html" with object=dataset %}</td>
+              <td class="text-end">{{ dataset.row_count|number }}</td>
+              <td class="text-end">{{ dataset.column_count }}</td>
+              <td>{{ dataset.created_at|date:"Y-m-d H:i" }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div></div>
+    {% include "core/_pagination.html" %}
+  {% else %}
+    <div class="card"><div class="card-body">
+      <p class="mb-0">No datasets yet. Upload a CSV or Excel file with column names in the first row.</p>
+    </div></div>
+  {% endif %}
+{% endblock %}
