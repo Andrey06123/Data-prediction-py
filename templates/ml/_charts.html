@@ -1,0 +1,7 @@
+<div class="row">
+  {% for name, chart in charts.items %}
+    <div class="{% if name == 'importance' %}col-12{% else %}col-lg-6{% endif %}">
+      {% include "core/_chart.html" %}
+    </div>
+  {% endfor %}
+</div>

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% load predictlab %}
+{% block title %}Predict {{ job.target_column }} · PredictLab{% endblock %}
+{% block content %}
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-start mb-3">
+    <div>
+      <h1 class="h3 mb-1">Predict {{ job.target_column }} {% include "core/_status.html" with object=job %}</h1>
+      <p class="text-secondary mb-0">
+        <a href="{{ job.dataset.get_absolute_url }}">{{ job.dataset.name }}</a> · {{ job.get_problem_type_display }}
+        {% if job.train_rows %}· {{ job.train_rows|number }} training rows, {{ job.test_rows|number }} test rows{% endif %}
+      </p>
+    </div>
+    <a class="btn btn-outline-danger" href="{% url 'ml:job_delete' job.pk %}">Delete</a>
+  </div>
+
+  {% if job.is_in_progress %}
+    <div class="alert alert-info">
+      <p class="mb-2">Training models: {{ done }} of {{ total }} finished. This page refreshes by itself.</p>
+      <progress class="w-100" value="{{ done }}" max="{{ total }}">{{ done }} of {{ total }}</progress>
+    </div>
+  {% elif job.is_failed %}
+    <div class="alert alert-danger">
+      <p>Training stopped: {{ job.error_message }}</p>
+      <a class="alert-link" href="{% url 'ml:wizard_target' job.dataset.pk %}">Change the settings and try again</a>
+    </div>
+  {% endif %}
+
+  {% for note in job.notes %}<div class="alert alert-warning">{{ note }}</div>{% endfor %}
+
+  {% if summary %}
+    <div class="card mb-4 border-primary"><div class="card-body">
+      <p class="fs-5 mb-3">{{ summary }}</p>
+      <a class="btn btn-primary" href="{% url 'predictions:single' best.pk %}">Make a prediction</a>
+      <a class="btn btn-outline-primary" href="{% url 'predictions:batch' best.pk %}">Predict a whole file</a>
+    </div></div>
+  {% endif %}
+
+  {% if leaderboard %}
+    <h2 class="h5">Leaderboard</h2>
+    <div class="card mb-2"><div class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead>
+          <tr>
+            <th>Algorithm</th>
+            {% for title in titles %}<th class="text-end">{{ title }}</th>{% endfor %}
+            <th class="text-end">Seconds</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for model, values in leaderboard %}
+            <tr {% if model.is_best %}class="table-primary"{% endif %}>
+              <td>
+                <a href="{{ model.get_absolute_url }}">{{ model.algorithm }}</a>
+                {% if model.is_best %}<span class="badge text-bg-primary">Best</span>{% endif %}
+              </td>
+              {% for value in values %}<td class="text-end">{{ value }}</td>{% endfor %}
+              <td class="text-end">{{ model.training_seconds|floatformat:1 }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div></div>
+    <p class="text-secondary small mb-4">
+      Models are ranked by five-fold cross-validation on the training rows.
+      All other columns are measured on test rows that no model saw during training.
+    </p>
+  {% elif job.is_completed %}
+    <p>All models of this job have been deleted.</p>
+  {% endif %}
+
+  {% if charts %}
+    <h2 class="h5">{{ best.algorithm }} in detail</h2>
+    {% include "ml/_charts.html" %}
+  {% endif %}
+{% endblock %}

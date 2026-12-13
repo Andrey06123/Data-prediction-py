@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load predictlab %}
+{% block title %}{{ model.name }} · PredictLab{% endblock %}
+{% block content %}
+  <h1 class="h3 mb-1">
+    {{ model.name }}
+    {% if model.is_best %}<span class="badge text-bg-primary">Best</span>{% endif %}
+    {% if model.is_active %}<span class="badge text-bg-success">Active</span>{% endif %}
+  </h1>
+  <p class="text-secondary">
+    <a href="{{ job.dataset.get_absolute_url }}">{{ job.dataset.name }}</a> ·
+    <a href="{{ job.get_absolute_url }}">Compare with the other models</a> ·
+    Trained {{ model.created_at|date:"Y-m-d H:i" }}
+  </p>
+  <p class="fs-5">{{ summary }}</p>
+  <div class="d-flex flex-wrap gap-2 mb-4">
+    <a class="btn btn-primary" href="{% url 'predictions:single' model.pk %}">Make a prediction</a>
+    <a class="btn btn-outline-primary" href="{% url 'predictions:batch' model.pk %}">Predict a whole file</a>
+    {% if not model.is_active %}
+      <form method="post" action="{% url 'ml:activate' model.pk %}">
+        {% csrf_token %}
+        <button class="btn btn-outline-primary" type="submit">Set as active</button>
+      </form>
+    {% endif %}
+    <a class="btn btn-outline-secondary" href="{% url 'ml:download' model.pk %}">Download model</a>
+    <a class="btn btn-outline-secondary" href="{% url 'ml:card' model.pk %}">Download model card</a>
+    <a class="btn btn-outline-secondary" href="{% url 'ml:rename' model.pk %}">Rename</a>
+    <a class="btn btn-outline-danger" href="{% url 'ml:delete' model.pk %}">Delete</a>
+  </div>
+  <div class="row g-4 mb-4">
+    <div class="col-lg-6">
+      <div class="card h-100">
+        <div class="card-header bg-white fw-semibold">Metrics</div>
+        <table class="table mb-0"><tbody>
+          {% for title, value in metrics %}<tr><td>{{ title }}</td><td class="text-end">{{ value }}</td></tr>{% endfor %}
+        </tbody></table>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card h-100">
+        <div class="card-header bg-white fw-semibold">Training</div>
+        <table class="table mb-0"><tbody>
+          <tr><td>Algorithm</td><td class="text-end">{{ model.algorithm }}</td></tr>
+          <tr><td>Training rows</td><td class="text-end">{{ job.train_rows|number }}</td></tr>
+          <tr><td>Test rows</td><td class="text-end">{{ job.test_rows|number }}</td></tr>
+          <tr><td>Random seed</td><td class="text-end">{{ job.random_seed }}</td></tr>
+          {% for name, value in parameters.items %}<tr><td><code>{{ name }}</code></td><td class="text-end">{{ value }}</td></tr>{% endfor %}
+        </tbody></table>
+      </div>
+    </div>
+  </div>
+  {% include "ml/_charts.html" %}
+{% endblock %}

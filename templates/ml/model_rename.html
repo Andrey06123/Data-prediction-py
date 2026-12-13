@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% load crispy_forms_filters %}
+{% block title %}Rename model · PredictLab{% endblock %}
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-lg-6">
+      <div class="card"><div class="card-body">
+        <h1 class="h4 mb-3">Rename model</h1>
+        <form method="post">
+          {% csrf_token %}
+          {{ form|crispy }}
+          <button class="btn btn-primary" type="submit">Save</button>
+          <a class="btn btn-outline-secondary" href="{% url 'ml:model' form.instance.pk %}">Cancel</a>
+        </form>
+      </div></div>
+    </div>
+  </div>
+{% endblock %}

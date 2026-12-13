@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% load crispy_forms_filters %}
+{% block title %}New prediction model · PredictLab{% endblock %}
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <p class="text-secondary mb-2">
+        <a href="{{ dataset.get_absolute_url }}">{{ dataset.name }}</a> · Step {{ step }} of 3
+      </p>
+      <div class="card"><div class="card-body">
+        <h1 class="h4 mb-3">{{ title }}</h1>
+        {% if step == 3 %}
+          <p>
+            Predict <strong>{{ target }}</strong> from {{ features|length }} column{{ features|length|pluralize }}:
+            {{ features|join:", " }}.
+          </p>
+          <p>Detected problem type: <strong>{{ detected }}</strong>. You can change it below.</p>
+        {% endif %}
+        <form method="post">
+          {% csrf_token %}
+          {{ form|crispy }}
+          {% if previous_url %}<a class="btn btn-outline-secondary" href="{{ previous_url }}">Back</a>{% endif %}
+          <button class="btn btn-primary" type="submit">{% if step == 3 %}Train models{% else %}Continue{% endif %}</button>
+        </form>
+      </div></div>
+    </div>
+  </div>
+{% endblock %}
