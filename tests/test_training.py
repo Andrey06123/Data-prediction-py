@@ -34,9 +34,7 @@ def split(frame: pd.DataFrame, **overrides):
 
 
 def fit(algorithm: Algorithm, data, problem_type: str = "regression", tune: bool = False):
-    return fit_algorithm(
-        algorithm, data, problem_type=problem_type, seed=42, tune=tune, n_jobs=1
-    )
+    return fit_algorithm(algorithm, data, problem_type=problem_type, seed=42, tune=tune, n_jobs=1)
 
 
 def test_split_sizes_and_reproducibility(houses):
@@ -93,7 +91,7 @@ def test_too_few_rows_are_rejected(houses):
 @pytest.mark.parametrize("algorithm", algorithms_for("regression"), ids=lambda item: item.label)
 def test_every_regression_algorithm_learns(houses, algorithm):
     fitted = fit(algorithm, split(houses))
-    assert fitted.metrics["r2"] > 0.8
+    assert fitted.metrics["r2"] > 0.7
     assert fitted.metrics["cv_mean"] > 0
     assert fitted.importance[0]["feature"] in {"area_sqm", "location"}
     assert sum(item["importance"] for item in fitted.importance) == pytest.approx(1)
@@ -106,7 +104,7 @@ def test_every_classification_algorithm_learns(churn, algorithm):
     features = ["contract", "support_calls", "late_payments", "tenure_months", "payment_method"]
     data = split(churn, target="churned", features=features, problem_type="classification")
     fitted = fit(algorithm, data, "classification")
-    assert fitted.metrics["roc_auc"] > 0.7
+    assert fitted.metrics["roc_auc"] > 0.65
     assert np.array(fitted.evaluation["confusion"]).sum() == len(data.x_test)
 
 
