@@ -1,0 +1,63 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ruff
+      - run: ruff check --output-format=github .
+
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: predictlab
+          POSTGRES_PASSWORD: predictlab
+          POSTGRES_DB: predictlab
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U predictlab"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      TEST_DATABASE_URL: postgres://predictlab:predictlab@localhost:5432/predictlab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: pytest
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the stack and wait until it is healthy
+        run: docker compose up --build --detach --wait --wait-timeout 300
+      - name: Load the demo data
+        run: docker compose exec -T web python manage.py seed_demo
+      - name: Check the pages and the worker
+        run: |
+          curl --fail --silent http://127.0.0.1:8000/healthz/
+          curl --fail --silent http://127.0.0.1:8000/ | grep "PredictLab"
+          docker compose exec -T worker celery -A config inspect ping
+      - name: Show logs
+        if: failure()
+        run: docker compose logs
