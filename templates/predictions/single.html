@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load crispy_forms_filters %}
+{% block title %}Make a prediction · PredictLab{% endblock %}
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <div class="card"><div class="card-body">
+        <h1 class="h4 mb-1">Predict {{ model.job.target_column }}</h1>
+        <p class="text-secondary">
+          With <a href="{{ model.get_absolute_url }}">{{ model.name }}</a>.
+          Many rows? <a href="{% url 'predictions:batch' model.pk %}">Predict a whole file</a>.
+        </p>
+        <form method="post">
+          {% csrf_token %}
+          {{ form|crispy }}
+          <button class="btn btn-primary" type="submit">Predict</button>
+        </form>
+      </div></div>
+    </div>
+  </div>
+{% endblock %}

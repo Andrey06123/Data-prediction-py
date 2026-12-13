@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% load predictlab %}
+{% block title %}{{ batch }} · PredictLab{% endblock %}
+{% block content %}
+  <h1 class="h3 mb-1">{{ batch }} {% include "core/_status.html" with object=batch %}</h1>
+  <p class="text-secondary">Predicted with <a href="{{ batch.trained_model.get_absolute_url }}">{{ batch.trained_model.name }}</a></p>
+  {% if batch.is_in_progress %}
+    <div class="alert alert-info">Predicting all rows. This page refreshes by itself.</div>
+  {% elif batch.is_failed %}
+    <div class="alert alert-danger">
+      <p>{{ batch.error_message }}</p>
+      <a class="alert-link" href="{% url 'predictions:batch' batch.trained_model.pk %}">Upload a corrected file</a>
+    </div>
+  {% else %}
+    <div class="card"><div class="card-body">
+      <p>{{ batch.row_count|number }} rows were predicted. The file contains your columns plus the predictions.</p>
+      <a class="btn btn-primary" href="{% url 'predictions:batch_download' batch.pk %}">Download CSV</a>
+    </div></div>
+  {% endif %}
+{% endblock %}

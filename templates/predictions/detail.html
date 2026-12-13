@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% load predictlab %}
+{% block title %}Prediction · PredictLab{% endblock %}
+{% block content %}
+  {% with model=prediction.trained_model %}
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="card mb-4 border-primary"><div class="card-body">
+          <h1 class="h6 text-secondary">Predicted {{ model.job.target_column }}</h1>
+          <p class="display-5 fw-semibold mb-0">{{ prediction.value|number }}</p>
+        </div></div>
+        {% if prediction.output.probabilities %}
+          <div class="card mb-4">
+            <div class="card-header bg-white fw-semibold">Probability of each class</div>
+            <ul class="list-group list-group-flush">
+              {% for item in prediction.output.probabilities %}
+                <li class="list-group-item">
+                  <div class="d-flex justify-content-between"><span>{{ item.label }}</span><span>{{ item.probability|percent }}</span></div>
+                  <progress class="w-100" value="{{ item.probability|stringformat:'.4f' }}" max="1">{{ item.probability|percent }}</progress>
+                </li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+        <a class="btn btn-primary" href="{% url 'predictions:single' model.pk %}">Predict another</a>
+        <a class="btn btn-outline-secondary" href="{% url 'predictions:history' %}">Prediction history</a>
+      </div>
+      <div class="col-lg-6">
+        <div class="card">
+          <div class="card-header bg-white fw-semibold">Input</div>
+          <table class="table mb-0"><tbody>
+            {% for name, value in prediction.input_items %}
+              <tr><td class="wrap">{{ name }}</td><td class="text-end wrap">{{ value|default_if_none:"unknown" }}</td></tr>
+            {% endfor %}
+          </tbody></table>
+        </div>
+        <p class="text-secondary mt-2">
+          <a href="{{ model.get_absolute_url }}">{{ model.name }}</a> · {{ prediction.created_at|date:"Y-m-d H:i" }}
+        </p>
+      </div>
+    </div>
+  {% endwith %}
+{% endblock %}

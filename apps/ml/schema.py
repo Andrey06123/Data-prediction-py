@@ -39,11 +39,7 @@ def _describe(series: pd.Series) -> dict[str, Any]:
         if len(values):
             spec.update(minimum=values.min(), maximum=values.max(), typical=values.median())
     elif kind == "datetime" and len(values):
-        spec.update(
-            minimum=values.min().date(),
-            maximum=values.max().date(),
-            has_time=bool((values != values.dt.normalize()).any()),
-        )
+        spec.update(minimum=values.min().date(), maximum=values.max().date())
     elif kind == "categorical":
         counts = to_text(values).value_counts()
         spec["choices"] = sorted(counts.head(MAX_CHOICES).index)

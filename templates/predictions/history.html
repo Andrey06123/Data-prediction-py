@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load predictlab %}
+{% block title %}Predictions · PredictLab{% endblock %}
+{% block content %}
+  <h1 class="h3 mb-4">Predictions</h1>
+  {% if batches %}
+    <h2 class="h5">Files</h2>
+    <div class="card mb-4"><div class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead><tr><th>File</th><th>Model</th><th>Status</th><th class="text-end">Rows</th><th>Uploaded</th></tr></thead>
+        <tbody>
+          {% for batch in batches %}
+            <tr>
+              <td class="wrap"><a href="{{ batch.get_absolute_url }}">{{ batch }}</a></td>
+              <td><a href="{{ batch.trained_model.get_absolute_url }}">{{ batch.trained_model.name }}</a></td>
+              <td>{% include "core/_status.html" with object=batch %}</td>
+              <td class="text-end">{{ batch.row_count|number }}</td>
+              <td>{{ batch.created_at|date:"Y-m-d H:i" }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div></div>
+  {% endif %}
+  <h2 class="h5">Single predictions</h2>
+  {% if predictions %}
+    <div class="card mb-3"><div class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead><tr><th>Result</th><th>Model</th><th>Input</th><th>Predicted on</th></tr></thead>
+        <tbody>
+          {% for prediction in predictions %}
+            <tr>
+              <td><a href="{{ prediction.get_absolute_url }}">{{ prediction.trained_model.job.target_column }}: {{ prediction.value|number }}</a></td>
+              <td><a href="{{ prediction.trained_model.get_absolute_url }}">{{ prediction.trained_model.name }}</a></td>
+              <td class="wrap small">{% for name, value in prediction.input_items %}{{ name }}: {{ value|default_if_none:"unknown" }}{% if not forloop.last %}, {% endif %}{% endfor %}</td>
+              <td>{{ prediction.created_at|date:"Y-m-d H:i" }}</td>
+            </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div></div>
+    {% include "core/_pagination.html" %}
+  {% else %}
+    <div class="card"><div class="card-body"><p class="mb-0">No predictions yet. Open a <a href="{% url 'ml:models' %}">model</a> to make one.</p></div></div>
+  {% endif %}
+{% endblock %}

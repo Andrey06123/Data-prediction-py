@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% load crispy_forms_filters %}
+{% block title %}Predict a whole file · PredictLab{% endblock %}
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-lg-8">
+      <div class="card"><div class="card-body">
+        <h1 class="h4 mb-1">Predict {{ model.job.target_column }} for a whole file</h1>
+        <p class="text-secondary">With <a href="{{ model.get_absolute_url }}">{{ model.name }}</a></p>
+        <p class="mb-1">The file needs these columns, in any order:</p>
+        <p>{% for spec in model.schema %}<code>{{ spec.name }}</code>{% if not forloop.last %}, {% endif %}{% endfor %}</p>
+        <form method="post" enctype="multipart/form-data">
+          {% csrf_token %}
+          {{ form|crispy }}
+          <button class="btn btn-primary" type="submit">Upload and predict</button>
+        </form>
+      </div></div>
+    </div>
+  </div>
+{% endblock %}
