@@ -53,6 +53,8 @@ jobs:
         run: docker compose up --build --detach --wait --wait-timeout 300
       - name: Load the demo data
         run: docker compose exec -T web python manage.py seed_demo
+      - name: Process a job in the worker
+        run: docker compose exec -T web python manage.py shell < .github/scripts/queue_check.py
       - name: Check the pages and the worker
         run: |
           curl --fail --silent http://127.0.0.1:8000/healthz/

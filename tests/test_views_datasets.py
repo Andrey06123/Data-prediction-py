@@ -14,9 +14,9 @@ from .conftest import SAMPLE_DIR
 from .factories import DatasetFactory
 
 
-def upload(client, name: str, content: bytes, **data):
+def upload(client, filename: str, content: bytes, **data):
     return client.post(
-        reverse("datasets:upload"), {"file": SimpleUploadedFile(name, content), **data}
+        reverse("datasets:upload"), {"file": SimpleUploadedFile(filename, content), **data}
     )
 
 

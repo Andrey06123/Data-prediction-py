@@ -5,6 +5,7 @@ import tempfile
 from pathlib import Path
 
 from .base import *  # noqa: F403
+from .base import MIDDLEWARE as BASE_MIDDLEWARE
 from .base import env
 
 DEBUG = False
@@ -16,6 +17,9 @@ ALLOWED_HOSTS = ["testserver", "localhost"]
 DATABASES = {
     "default": env.db_url_config(os.environ.get("TEST_DATABASE_URL", "sqlite://:memory:"))
 }
+
+# Tests need no static files, so WhiteNoise would only warn about the missing folder.
+MIDDLEWARE = [name for name in BASE_MIDDLEWARE if not name.startswith("whitenoise.")]
 
 CELERY_TASK_ALWAYS_EAGER = True
 CELERY_TASK_EAGER_PROPAGATES = True
