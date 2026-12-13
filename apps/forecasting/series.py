@@ -34,7 +34,7 @@ def prepare_series(frame: pd.DataFrame, date_column: str, value_column: str) -> 
         to_numbers(frame[value_column]).to_numpy(dtype=float),
         index=pd.DatetimeIndex(to_dates(frame[date_column])),
     )
-    series = series[series.index.notna() & series.notna()].sort_index()
+    series = series[series.index.notna() & series.notna().to_numpy()].sort_index()
     notes = []
     if series.index.has_duplicates:
         series = series.groupby(level=0).sum()

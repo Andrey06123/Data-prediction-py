@@ -173,7 +173,9 @@ def load_bundle(model: TrainedModel) -> dict[str, Any]:
     try:
         return joblib.load(model.model_file.path)
     except FileNotFoundError as error:
-        raise UserFacingError("The file of this model is missing. Please train it again.") from error
+        raise UserFacingError(
+            "The file of this model is missing. Please train it again."
+        ) from error
 
 
 def activate_model(model: TrainedModel) -> None:

@@ -17,6 +17,12 @@ COLOURS = {
 }
 
 
+def _translucent(colour: str, opacity: float = 0.2) -> str:
+    """Convert ``#rrggbb`` to an ``rgba()`` fill."""
+    red, green, blue = (int(colour[start : start + 2], 16) for start in (1, 3, 5))
+    return f"rgba({red}, {green}, {blue}, {opacity})"
+
+
 def forecast_figure(result: dict[str, Any], value_column: str) -> go.Figure:
     """History, forecast and 95% interval."""
     history, forecast = result["history"], result["forecast"]
@@ -27,8 +33,7 @@ def forecast_figure(result: dict[str, Any], value_column: str) -> go.Figure:
             x=[*forecast["dates"], *reversed(forecast["dates"])],
             y=[*forecast["upper"], *reversed(forecast["lower"])],
             fill="toself",
-            fillcolor=colour,
-            opacity=0.2,
+            fillcolor=_translucent(colour),
             line={"width": 0},
             name="95% interval",
             hoverinfo="skip",
@@ -86,7 +91,5 @@ def holdout_figure(result: dict[str, Any], value_column: str) -> go.Figure:
                 hovertemplate="%{y:,.4~g}",
             )
         )
-    style(
-        fig, title="Test on the latest known values", y_title=value_column, height=420
-    )
+    style(fig, title="Test on the latest known values", y_title=value_column, height=420)
     return fig.update_layout(hovermode="x unified")
