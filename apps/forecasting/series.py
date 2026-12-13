@@ -69,7 +69,7 @@ def prepare_series(frame: pd.DataFrame, date_column: str, value_column: str) -> 
 
 def _approximate_frequency(index: pd.DatetimeIndex) -> str:
     """Pick the closest calendar frequency from the typical distance between dates."""
-    days = index.to_series().diff().median() / pd.Timedelta(days=1)
+    days = index.to_series().diff().dt.total_seconds().median() / 86_400
     if days < 0.9:
         return "h"
     if days <= 1.5:

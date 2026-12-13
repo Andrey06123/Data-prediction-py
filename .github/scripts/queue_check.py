@@ -11,7 +11,8 @@ from apps.datasets.services import create_dataset
 from apps.datasets.tasks import profile_dataset_task
 
 with (settings.BASE_DIR / "sample_data" / "monthly_sales.csv").open("rb") as handle:
-    dataset = create_dataset(User.objects.get(username="demo"), "Queue check", File(handle, "s.csv"))
+    demo = User.objects.get(username="demo")
+    dataset = create_dataset(demo, "Queue check", File(handle, "a.csv"))
 enqueue(profile_dataset_task, dataset)
 for _ in range(60):
     dataset.refresh_from_db()

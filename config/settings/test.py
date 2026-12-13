@@ -1,4 +1,4 @@
-"""Test settings: fast hashing, eager Celery and SQLite unless DATABASE_URL is set."""
+"""Test settings: fast hashing, eager Celery and SQLite unless TEST_DATABASE_URL is set."""
 
 import os
 import tempfile
