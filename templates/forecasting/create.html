@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% load crispy_forms_filters %}
+{% block title %}New forecast · PredictLab{% endblock %}
+{% block content %}
+  <div class="row justify-content-center">
+    <div class="col-lg-7">
+      <div class="card"><div class="card-body">
+        <h1 class="h4 mb-1">New forecast</h1>
+        <p class="text-secondary">From <a href="{{ dataset.get_absolute_url }}">{{ dataset.name }}</a></p>
+        {% if form.is_usable %}
+          <form method="post">
+            {% csrf_token %}
+            {{ form|crispy }}
+            <button class="btn btn-primary" type="submit">Create forecast</button>
+          </form>
+        {% else %}
+          <p class="mb-0">This dataset needs a date column and a number column. Write dates as YYYY-MM-DD and upload the file again.</p>
+        {% endif %}
+      </div></div>
+    </div>
+  </div>
+{% endblock %}
