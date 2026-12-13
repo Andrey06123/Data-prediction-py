@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="py-5 text-center">
+    <h1 class="display-5 fw-semibold">Predict from your own data</h1>
+    <p class="lead text-secondary mx-auto" style="max-width: 40rem">
+      Upload a spreadsheet and choose the column you want to predict. PredictLab trains
+      several machine learning models, shows you which one works best, and uses it on new data.
+    </p>
+    <a class="btn btn-primary btn-lg" href="{% url 'accounts:register' %}">Create account</a>
+    <a class="btn btn-outline-primary btn-lg" href="{% url 'accounts:login' %}">Log in</a>
+  </div>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <h2 class="h5">Explore</h2>
+      <p>See column types, missing values, distributions and correlations for any CSV or Excel file.</p>
+    </div>
+    <div class="col-md-4">
+      <h2 class="h5">Train and compare</h2>
+      <p>Up to five models are trained and cross-validated, then ranked with a plain-language summary.</p>
+    </div>
+    <div class="col-md-4">
+      <h2 class="h5">Predict and forecast</h2>
+      <p>Predict one row or a whole file, and forecast monthly, weekly or daily figures.</p>
+    </div>
+  </div>
+{% endblock %}

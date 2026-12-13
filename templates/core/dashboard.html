@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Dashboard · PredictLab{% endblock %}
+{% block content %}
+  <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mb-4">
+    <h1 class="h3 mb-0">Dashboard</h1>
+    <div>
+      <a class="btn btn-outline-primary" href="{% url 'datasets:upload' %}">Upload dataset</a>
+      <a class="btn btn-primary" href="{% url 'ml:wizard_start' %}">New prediction model</a>
+    </div>
+  </div>
+  <div class="row g-3 mb-4">
+    {% for label, count, url_name in counts %}
+      <div class="col-6 col-lg-3">
+        <a class="card text-decoration-none h-100" href="{% url url_name %}">
+          <div class="card-body">
+            <div class="text-secondary">{{ label }}</div>
+            <div class="fs-2 fw-semibold">{{ count }}</div>
+          </div>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="card h-100">
+        <div class="card-header bg-white fw-semibold">Recent datasets</div>
+        <ul class="list-group list-group-flush">
+          {% for dataset in recent_datasets %}
+            <li class="list-group-item d-flex justify-content-between">
+              <a href="{{ dataset.get_absolute_url }}">{{ dataset.name }}</a>
+              {% include "core/_status.html" with object=dataset %}
+            </li>
+          {% empty %}
+            <li class="list-group-item">No datasets yet. <a href="{% url 'datasets:upload' %}">Upload a CSV or Excel file</a> to begin.</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card h-100">
+        <div class="card-header bg-white fw-semibold">Recent training</div>
+        <ul class="list-group list-group-flush">
+          {% for job in recent_jobs %}
+            <li class="list-group-item d-flex justify-content-between">
+              <a href="{{ job.get_absolute_url }}">{{ job.target_column }} from {{ job.dataset.name }}</a>
+              {% include "core/_status.html" with object=job %}
+            </li>
+          {% empty %}
+            <li class="list-group-item">No models trained yet.</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+{% endblock %}
