@@ -1,0 +1,1201 @@
+customer_id,signup_date,age,contract,payment_method,internet_service,tenure_months,monthly_charges,support_calls,late_payments,churned
+C00001,2024-05-10,31,One year,Electronic check,Fiber,7,72.99,1,0,no
+C00002,2021-02-05,28,Two year,Electronic check,Fiber,46,,2,0,no
+C00003,2020-03-28,28,One year,Electronic check,Fiber,57,,3,3,yes
+C00004,2018-12-26,59,Two year,Electronic check,DSL,72,52.77,2,1,no
+C00005,2023-01-24,48,Month-to-month,Bank transfer,Fiber,23,75.55,3,0,no
+C00006,2023-05-13,53,Month-to-month,Bank transfer,Fiber,19,63.47,0,0,yes
+C00007,2022-11-24,52,Month-to-month,Bank transfer,Fiber,25,88.30,1,0,no
+C00008,2023-11-13,39,Month-to-month,Bank transfer,Fiber,13,75.27,0,1,yes
+C00009,2024-11-13,18,Month-to-month,Electronic check,Fiber,1,79.03,0,0,no
+C00010,2020-02-15,55,Two year,Electronic check,Fiber,58,82.25,2,3,no
+C00011,2023-07-09,26,One year,Credit card,Fiber,17,79.72,1,0,no
+C00012,2021-09-29,48,One year,Credit card,DSL,39,53.27,0,0,no
+C00013,2024-11-18,,Month-to-month,Credit card,Fiber,1,83.85,4,0,yes
+C00014,2023-08-17,49,Month-to-month,Bank transfer,Fiber,16,63.40,1,0,no
+C00015,2022-04-21,60,One year,Bank transfer,None,32,31.93,0,0,no
+C00016,2024-06-14,65,Month-to-month,Credit card,DSL,6,66.26,1,3,no
+C00017,2024-07-15,29,Month-to-month,Bank transfer,Fiber,5,86.27,1,0,yes
+C00018,2024-03-01,39,Month-to-month,Bank transfer,DSL,10,49.01,0,0,no
+C00019,2020-08-18,26,Two year,Electronic check,None,52,28.62,2,1,no
+C00020,2023-09-01,25,Month-to-month,Credit card,DSL,16,44.01,2,0,yes
+C00021,2020-05-07,48,Two year,Credit card,Fiber,55,82.78,1,0,no
+C00022,2023-03-02,39,One year,Credit card,Fiber,22,84.59,0,1,no
+C00023,2020-11-10,45,Month-to-month,Credit card,Fiber,49,75.56,0,0,no
+C00024,2022-03-31,40,Month-to-month,Credit card,None,33,25.67,3,1,no
+C00025,2024-08-24,26,Month-to-month,Credit card,None,4,24.51,1,0,no
+C00026,2022-04-18,39,Month-to-month,Credit card,Fiber,32,104.29,0,0,no
+C00027,2024-11-28,46,Month-to-month,Electronic check,DSL,1,46.87,1,0,no
+C00028,2019-01-01,40,Month-to-month,Bank transfer,None,72,15.00,0,2,no
+C00029,2023-10-18,54,Month-to-month,Bank transfer,None,14,20.07,1,1,no
+C00030,2023-08-10,55,One year,Bank transfer,DSL,16,65.75,0,2,yes
+C00031,2020-12-17,18,One year,Bank transfer,None,48,25.41,1,0,no
+C00032,2024-11-24,26,Month-to-month,Electronic check,Fiber,1,82.22,2,2,yes
+C00033,2021-06-06,41,One year,Credit card,None,42,27.71,1,1,no
+C00034,2021-06-16,61,Two year,Credit card,Fiber,42,85.23,0,0,no
+C00035,2020-02-06,44,Two year,Credit card,DSL,58,60.98,2,0,no
+C00036,2023-06-08,46,Month-to-month,Electronic check,None,18,,2,0,no
+C00037,2023-05-30,55,Month-to-month,Credit card,Fiber,19,80.15,2,1,yes
+C00038,2023-05-28,27,One year,Electronic check,Fiber,19,86.00,1,3,yes
+C00039,2024-10-15,41,Month-to-month,Credit card,None,2,23.51,1,2,no
+C00040,2021-07-22,29,One year,Credit card,Fiber,41,79.37,0,0,no
+C00041,2024-11-28,40,Month-to-month,Bank transfer,DSL,1,48.22,1,1,yes
+C00042,2019-09-22,37,Two year,Electronic check,DSL,63,60.48,1,4,no
+C00043,2024-10-21,62,One year,Bank transfer,Fiber,2,85.48,3,1,yes
+C00044,2022-02-11,23,Month-to-month,Credit card,DSL,34,61.46,0,3,no
+C00045,2020-05-17,49,Two year,Electronic check,None,55,34.71,1,0,no
+C00046,2022-12-19,53,One year,Bank transfer,Fiber,24,67.59,5,1,no
+C00047,2022-04-25,56,One year,Credit card,Fiber,32,64.49,0,0,no
+C00048,2019-08-25,56,Two year,Credit card,Fiber,64,79.90,3,1,no
+C00049,2024-10-16,57,Month-to-month,Electronic check,DSL,2,43.47,4,0,yes
+C00050,2023-07-24,27,Month-to-month,Electronic check,None,17,32.70,3,1,yes
+C00051,2022-02-15,23,Month-to-month,Bank transfer,Fiber,34,72.05,1,0,no
+C00052,2023-12-25,37,Month-to-month,Credit card,DSL,12,54.29,1,0,no
+C00053,2023-08-27,45,Month-to-month,Bank transfer,Fiber,16,76.34,2,1,yes
+C00054,2023-04-14,72,Month-to-month,Credit card,DSL,20,58.06,1,1,yes
+C00055,2024-05-16,65,Month-to-month,Electronic check,Fiber,7,82.21,2,1,yes
+C00056,2023-05-17,41,Month-to-month,Electronic check,None,19,16.73,1,2,yes
+C00057,2020-08-14,33,Month-to-month,Credit card,Fiber,52,80.99,2,0,no
+C00058,2020-09-14,21,One year,Credit card,DSL,51,54.18,2,0,no
+C00059,2024-11-14,28,Month-to-month,Credit card,DSL,1,59.74,1,1,yes
+C00060,2023-01-14,26,Month-to-month,Credit card,DSL,23,63.76,1,0,no
+C00061,2023-05-23,30,Month-to-month,Credit card,Fiber,19,82.17,2,0,no
+C00062,2020-02-14,40,Two year,Credit card,None,58,26.88,1,1,no
+C00063,2023-10-15,21,Month-to-month,Credit card,DSL,14,52.91,0,1,yes
+C00064,2019-06-19,45,One year,Bank transfer,Fiber,66,87.80,3,1,yes
+C00065,2022-08-14,54,Month-to-month,Credit card,DSL,28,54.98,0,0,no
+C00066,2021-12-13,53,One year,Credit card,Fiber,36,78.82,2,1,no
+C00067,2019-11-22,,Month-to-month,Bank transfer,Fiber,61,88.45,1,0,no
+C00068,2024-08-15,61,Month-to-month,Electronic check,None,4,16.39,1,0,yes
+C00069,2024-03-01,55,Month-to-month,Bank transfer,Fiber,10,82.63,4,1,yes
+C00070,2021-02-24,39,Two year,Electronic check,Fiber,46,89.37,0,0,no
+C00071,2021-01-14,59,Month-to-month,Credit card,Fiber,47,68.71,2,0,no
+C00072,2023-02-05,64,Month-to-month,Electronic check,Fiber,22,83.98,0,1,yes
+C00073,2022-03-29,38,One year,Bank transfer,DSL,33,49.18,1,0,no
+C00074,2024-10-27,40,Month-to-month,Credit card,None,2,29.14,4,0,yes
+C00075,2024-08-29,18,Month-to-month,Electronic check,DSL,4,53.10,3,0,yes
+C00076,2018-12-29,46,Month-to-month,Credit card,None,72,29.45,2,0,no
+C00077,2024-11-16,37,Month-to-month,Credit card,DSL,1,59.14,0,0,no
+C00078,2024-04-15,63,Month-to-month,Credit card,DSL,8,47.72,1,0,no
+C00079,2019-06-22,47,Month-to-month,Electronic check,DSL,66,51.04,1,1,no
+C00080,2023-09-15,33,One year,Credit card,DSL,15,41.17,1,1,no
+C00081,2021-10-14,36,Month-to-month,Bank transfer,DSL,38,55.82,3,2,yes
+C00082,2021-02-13,47,Two year,Electronic check,DSL,46,44.41,1,1,no
+C00083,2021-03-06,47,Two year,Credit card,DSL,45,60.39,3,0,no
+C00084,2023-08-31,43,One year,Electronic check,DSL,16,50.64,2,0,no
+C00085,2021-04-22,49,Two year,Credit card,None,44,25.55,1,0,no
+C00086,2024-02-13,55,Month-to-month,Electronic check,Fiber,10,88.92,0,1,no
+C00087,2023-09-27,27,Month-to-month,Bank transfer,DSL,15,45.76,1,1,yes
+C00088,2022-03-19,42,One year,Bank transfer,Fiber,33,62.18,1,0,no
+C00089,2018-12-31,43,Two year,Electronic check,Fiber,72,75.09,3,2,no
+C00090,2021-10-10,40,One year,Credit card,None,38,28.07,1,1,no
+C00091,2020-10-28,48,Two year,Electronic check,Fiber,50,69.43,0,1,no
+C00092,2021-03-15,34,Month-to-month,Electronic check,DSL,45,63.06,1,1,yes
+C00093,2024-08-12,34,Month-to-month,Bank transfer,DSL,4,42.73,3,0,yes
+C00094,2023-04-28,31,Two year,Credit card,Fiber,20,78.83,0,0,no
+C00095,2021-08-31,50,Month-to-month,Credit card,DSL,40,48.10,0,0,no
+C00096,2022-02-04,51,Two year,Electronic check,DSL,34,50.92,2,3,no
+C00097,2024-10-09,48,Month-to-month,Credit card,DSL,2,56.36,0,0,no
+C00098,2022-11-09,29,One year,Bank transfer,Fiber,25,71.82,5,0,no
+C00099,2021-10-22,18,Two year,Electronic check,Fiber,38,81.18,1,1,no
+C00100,2024-06-06,61,Month-to-month,Credit card,Fiber,6,74.70,1,0,no
+C00101,2021-05-31,48,Month-to-month,Bank transfer,DSL,43,,0,0,no
+C00102,2024-11-15,47,Month-to-month,Bank transfer,None,1,24.49,1,2,no
+C00103,2023-05-26,53,Month-to-month,Credit card,DSL,19,54.11,2,1,no
+C00104,2021-07-07,18,Two year,Electronic check,DSL,41,59.39,2,2,yes
+C00105,2022-10-12,36,One year,Electronic check,Fiber,26,87.97,1,0,yes
+C00106,2022-10-20,35,One year,Electronic check,Fiber,26,82.85,2,2,yes
+C00107,2024-09-11,47,One year,Electronic check,DSL,3,70.24,1,0,no
+C00108,2023-06-05,18,Month-to-month,Credit card,DSL,18,58.98,2,0,yes
+C00109,2022-09-07,40,One year,Bank transfer,DSL,27,54.54,1,1,no
+C00110,2024-11-16,20,Month-to-month,Electronic check,Fiber,1,65.54,3,0,no
+C00111,2021-09-05,46,Month-to-month,Bank transfer,DSL,39,49.39,1,2,yes
+C00112,2020-02-24,25,Two year,Credit card,DSL,58,57.96,1,1,no
+C00113,2024-11-10,22,Month-to-month,Credit card,Fiber,1,62.51,4,0,yes
+C00114,2024-10-08,57,Month-to-month,Credit card,Fiber,2,79.29,0,1,yes
+C00115,2024-10-05,48,Month-to-month,Electronic check,None,2,25.61,1,0,no
+C00116,2024-09-06,27,Month-to-month,Credit card,Fiber,3,96.75,1,0,no
+C00117,2019-07-13,,Two year,Credit card,DSL,65,51.42,1,0,no
+C00118,2024-11-16,26,Month-to-month,Credit card,None,1,20.36,2,0,no
+C00119,2024-04-22,35,Month-to-month,Bank transfer,None,8,22.06,4,0,yes
+C00120,2024-06-10,18,Month-to-month,Electronic check,DSL,6,68.93,4,0,no
+C00121,2019-02-08,,Two year,Electronic check,Fiber,70,82.67,2,1,no
+C00122,2022-05-09,48,Month-to-month,Electronic check,Fiber,31,71.01,0,2,yes
+C00123,2022-06-14,18,One year,Electronic check,Fiber,30,78.82,3,0,no
+C00124,2019-11-30,29,Two year,Electronic check,DSL,61,52.11,1,0,no
+C00125,2020-03-23,52,Two year,Credit card,DSL,57,61.03,1,0,no
+C00126,2019-08-15,49,Two year,Bank transfer,DSL,64,51.24,4,0,no
+C00127,2018-12-20,37,Month-to-month,Bank transfer,None,72,39.94,1,1,no
+C00128,2021-12-26,73,One year,Credit card,DSL,36,49.30,1,0,no
+C00129,2020-04-05,64,One year,Credit card,Fiber,56,81.62,2,0,no
+C00130,2021-11-09,41,One year,Electronic check,Fiber,37,79.40,3,1,no
+C00131,2019-07-09,27,Two year,Bank transfer,DSL,65,58.27,1,2,no
+C00132,2023-12-05,36,Month-to-month,Electronic check,DSL,12,50.40,1,0,no
+C00133,2024-08-30,39,Month-to-month,Bank transfer,None,4,21.05,1,0,no
+C00134,2020-10-25,55,Two year,Credit card,Fiber,50,63.85,2,0,no
+C00135,2024-09-27,31,Month-to-month,Credit card,Fiber,3,72.29,0,0,yes
+C00136,2021-07-31,36,One year,Electronic check,DSL,41,56.09,1,0,no
+C00137,2024-08-15,45,Month-to-month,Electronic check,DSL,4,45.46,0,0,no
+C00138,2021-04-10,44,One year,Credit card,DSL,44,51.85,1,0,no
+C00139,2022-06-17,22,Two year,Electronic check,Fiber,30,79.96,1,2,no
+C00140,2023-11-25,30,Month-to-month,Credit card,None,13,15.75,1,0,yes
+C00141,2024-07-15,40,Month-to-month,Bank transfer,DSL,5,36.79,2,0,yes
+C00142,2024-02-03,37,Month-to-month,Credit card,Fiber,10,76.18,3,0,yes
+C00143,2023-11-21,50,Month-to-month,Electronic check,None,13,26.30,1,0,yes
+C00144,2020-09-29,18,Two year,Electronic check,Fiber,51,76.72,0,1,no
+C00145,2024-06-19,26,Month-to-month,Electronic check,DSL,6,37.26,2,0,yes
+C00146,2023-04-10,45,Month-to-month,Bank transfer,Fiber,20,89.63,2,0,yes
+C00147,2024-08-19,67,Month-to-month,Bank transfer,DSL,4,54.56,0,1,no
+C00148,2024-06-22,49,Two year,Bank transfer,None,6,48.48,0,1,no
+C00149,2022-06-25,54,One year,Electronic check,DSL,30,,1,1,no
+C00150,2024-11-22,34,Month-to-month,Credit card,DSL,1,67.47,4,0,no
+C00151,2024-04-10,31,Month-to-month,Bank transfer,Fiber,8,75.87,0,0,no
+C00152,2024-03-23,51,Month-to-month,Credit card,Fiber,9,90.77,3,1,no
+C00153,2024-05-31,44,Month-to-month,Bank transfer,Fiber,7,66.11,2,3,yes
+C00154,2024-08-08,58,Month-to-month,Credit card,Fiber,4,89.45,2,0,no
+C00155,2021-01-18,41,One year,Credit card,DSL,47,53.88,1,0,no
+C00156,2021-05-16,66,Two year,Bank transfer,Fiber,43,74.63,1,1,yes
+C00157,2021-08-13,47,Month-to-month,Credit card,DSL,40,61.12,1,1,yes
+C00158,2023-03-11,49,Month-to-month,Electronic check,Fiber,21,70.99,2,0,no
+C00159,2021-04-19,62,One year,Electronic check,DSL,44,47.77,1,0,no
+C00160,2020-01-30,48,Two year,Credit card,Fiber,59,70.89,0,1,no
+C00161,2021-09-29,57,Two year,Bank transfer,Fiber,39,78.09,2,0,no
+C00162,2024-11-20,50,Month-to-month,Bank transfer,Fiber,1,75.17,0,0,yes
+C00163,2019-07-22,52,Month-to-month,Credit card,Fiber,65,86.64,2,1,yes
+C00164,2021-06-21,35,One year,Bank transfer,Fiber,42,69.94,3,1,yes
+C00165,2022-03-26,21,One year,Electronic check,Fiber,33,72.67,0,0,yes
+C00166,2024-08-31,,Month-to-month,Bank transfer,DSL,4,65.82,0,0,yes
+C00167,2021-02-19,56,One year,Bank transfer,Fiber,46,71.52,1,2,no
+C00168,2022-10-18,20,One year,Electronic check,Fiber,26,69.29,2,0,yes
+C00169,2021-02-21,71,Two year,Electronic check,Fiber,46,76.83,0,3,no
+C00170,2020-11-30,25,Month-to-month,Bank transfer,None,49,32.60,1,0,no
+C00171,2024-08-16,45,Month-to-month,Electronic check,DSL,4,62.28,1,2,no
+C00172,2022-08-12,18,Two year,Bank transfer,Fiber,28,87.83,0,0,no
+C00173,2022-08-15,28,One year,Electronic check,DSL,28,48.02,0,0,no
+C00174,2020-07-24,68,One year,Electronic check,DSL,53,32.76,0,1,no
+C00175,2020-08-14,18,Two year,Bank transfer,Fiber,52,76.03,2,3,no
+C00176,2020-10-25,47,Two year,Bank transfer,Fiber,50,87.26,1,0,no
+C00177,2024-10-30,44,Month-to-month,Credit card,None,2,33.49,2,0,yes
+C00178,2023-10-26,29,Month-to-month,Credit card,None,14,15.00,2,1,yes
+C00179,2023-01-22,60,Month-to-month,Bank transfer,DSL,23,57.09,2,0,no
+C00180,2018-12-19,61,Two year,Electronic check,Fiber,72,66.06,1,2,no
+C00181,2020-03-28,49,Two year,Bank transfer,Fiber,57,90.12,1,0,no
+C00182,2024-09-12,73,Month-to-month,Electronic check,DSL,3,57.63,0,0,no
+C00183,2024-11-12,46,Month-to-month,Electronic check,DSL,1,52.41,0,0,yes
+C00184,2024-08-30,,Month-to-month,Bank transfer,DSL,4,52.32,1,0,no
+C00185,2024-11-09,53,Month-to-month,Bank transfer,None,1,33.26,3,0,yes
+C00186,2021-05-07,60,Two year,Electronic check,Fiber,43,79.65,0,1,no
+C00187,2022-12-09,56,Month-to-month,Electronic check,None,24,15.00,2,0,no
+C00188,2022-03-14,75,Month-to-month,Credit card,Fiber,33,67.46,2,0,no
+C00189,2023-07-16,55,Month-to-month,Bank transfer,None,17,15.00,2,1,no
+C00190,2022-09-27,68,Month-to-month,Electronic check,DSL,27,48.02,2,1,yes
+C00191,2024-03-25,30,Month-to-month,Electronic check,None,9,29.00,2,0,no
+C00192,2024-07-04,43,Month-to-month,Electronic check,Fiber,5,97.06,0,0,no
+C00193,2024-05-10,49,Month-to-month,Bank transfer,DSL,7,54.21,2,1,no
+C00194,2023-04-26,39,One year,Bank transfer,None,20,32.20,1,1,no
+C00195,2024-10-26,49,Month-to-month,Bank transfer,Fiber,2,80.81,1,0,no
+C00196,2021-09-23,50,One year,Credit card,DSL,39,38.61,1,0,no
+C00197,2021-06-11,52,One year,Bank transfer,DSL,42,42.17,0,0,no
+C00198,2018-12-08,34,Two year,Bank transfer,None,72,31.93,1,1,no
+C00199,2019-12-16,25,Two year,Electronic check,Fiber,60,63.17,0,1,no
+C00200,2024-05-30,37,Month-to-month,Electronic check,Fiber,7,74.29,3,1,yes
+C00201,2023-10-09,63,Month-to-month,Credit card,Fiber,14,69.26,1,0,no
+C00202,2024-04-10,64,Month-to-month,Electronic check,None,8,31.63,4,1,yes
+C00203,2023-01-19,52,One year,Credit card,Fiber,23,80.55,0,0,no
+C00204,2021-02-12,88,Month-to-month,Credit card,Fiber,46,98.70,2,2,no
+C00205,2024-09-11,31,Month-to-month,Bank transfer,Fiber,3,75.83,1,0,yes
+C00206,2023-07-27,54,Month-to-month,Bank transfer,DSL,17,46.38,0,0,no
+C00207,2022-05-07,45,Month-to-month,Bank transfer,DSL,31,39.64,0,0,no
+C00208,2023-03-07,23,Month-to-month,Credit card,Fiber,21,67.80,0,1,yes
+C00209,2020-05-18,38,Month-to-month,Electronic check,DSL,55,51.90,1,0,no
+C00210,2023-03-12,68,Month-to-month,Bank transfer,None,21,15.00,1,1,yes
+C00211,2022-12-07,45,One year,Bank transfer,Fiber,24,97.91,2,0,no
+C00212,2021-04-22,42,Two year,Bank transfer,DSL,44,42.44,1,0,no
+C00213,2021-07-11,40,Two year,Electronic check,DSL,41,48.54,1,1,no
+C00214,2024-01-06,55,Month-to-month,Bank transfer,Fiber,11,86.14,0,0,no
+C00215,2022-11-28,48,One year,Bank transfer,Fiber,25,60.64,1,0,no
+C00216,2022-01-11,18,Two year,Credit card,DSL,35,65.09,3,0,yes
+C00217,2021-06-16,40,One year,Bank transfer,DSL,42,37.16,2,1,no
+C00218,2024-03-22,32,One year,Electronic check,Fiber,9,73.60,0,1,no
+C00219,2023-05-19,30,One year,Credit card,Fiber,19,87.65,3,0,no
+C00220,2021-03-27,,One year,Credit card,Fiber,45,73.99,0,1,no
+C00221,2023-11-27,29,Month-to-month,Credit card,DSL,13,45.04,0,1,yes
+C00222,2023-12-24,35,Month-to-month,Bank transfer,Fiber,12,87.43,0,0,no
+C00223,2023-03-31,67,Month-to-month,Credit card,DSL,21,62.91,1,1,no
+C00224,2024-10-05,38,Month-to-month,Electronic check,Fiber,2,74.69,0,2,yes
+C00225,2024-05-27,44,One year,Credit card,None,7,43.32,1,2,yes
+C00226,2023-04-11,56,Month-to-month,Credit card,Fiber,20,71.46,1,1,no
+C00227,2018-12-22,26,Month-to-month,Bank transfer,Fiber,72,81.38,1,0,no
+C00228,2023-10-26,34,Month-to-month,Bank transfer,Fiber,14,83.11,2,1,yes
+C00229,2022-01-27,40,Month-to-month,Credit card,None,35,21.57,1,2,no
+C00230,2022-07-16,41,Two year,Bank transfer,DSL,29,57.13,2,0,no
+C00231,2023-08-11,38,One year,Electronic check,DSL,16,64.73,0,0,no
+C00232,2022-12-14,18,Month-to-month,Credit card,Fiber,24,94.81,3,0,yes
+C00233,2024-05-01,75,Month-to-month,Credit card,Fiber,8,80.95,1,0,no
+C00234,2024-01-27,45,Month-to-month,Bank transfer,Fiber,11,95.00,0,1,yes
+C00235,2021-10-25,52,One year,Bank transfer,Fiber,38,72.01,1,1,no
+C00236,2021-09-30,54,Month-to-month,Bank transfer,DSL,39,50.66,0,0,no
+C00237,2024-10-30,26,Month-to-month,Credit card,Fiber,2,70.03,2,1,yes
+C00238,2023-11-11,33,Month-to-month,Electronic check,Fiber,13,68.78,0,1,yes
+C00239,2023-07-24,56,One year,Bank transfer,Fiber,17,75.89,3,0,yes
+C00240,2021-07-29,18,Month-to-month,Electronic check,DSL,41,38.53,0,3,no
+C00241,2020-10-08,34,Two year,Electronic check,DSL,50,47.39,3,0,no
+C00242,2022-01-27,18,One year,Credit card,None,35,20.41,2,1,no
+C00243,2023-10-13,32,One year,Bank transfer,DSL,14,66.45,1,0,no
+C00244,2022-04-22,23,One year,Bank transfer,None,32,23.82,1,0,no
+C00245,2022-02-19,28,One year,Electronic check,DSL,34,64.47,1,0,no
+C00246,2024-04-07,39,Month-to-month,Credit card,Fiber,8,81.45,1,2,yes
+C00247,2024-02-12,48,Month-to-month,Bank transfer,None,10,26.45,0,1,yes
+C00248,2020-05-29,39,Two year,Bank transfer,None,55,28.15,1,1,no
+C00249,2024-07-17,43,Month-to-month,Bank transfer,Fiber,5,74.56,1,1,yes
+C00250,2022-02-26,41,Month-to-month,Credit card,Fiber,34,83.51,1,0,no
+C00251,2022-11-25,35,Month-to-month,Bank transfer,DSL,25,60.42,2,1,yes
+C00252,2023-09-20,37,Month-to-month,Credit card,None,15,15.00,2,0,no
+C00253,2023-09-11,40,Month-to-month,Bank transfer,Fiber,15,86.69,0,0,no
+C00254,2024-11-15,51,Month-to-month,Electronic check,Fiber,1,89.46,0,1,yes
+C00255,2023-02-15,44,Two year,Bank transfer,DSL,22,64.11,1,1,no
+C00256,2024-07-14,31,Month-to-month,Bank transfer,Fiber,5,68.98,2,1,yes
+C00257,2021-04-12,69,Month-to-month,Bank transfer,Fiber,44,70.62,1,0,no
+C00258,2023-12-28,58,Month-to-month,Bank transfer,None,12,19.06,0,1,no
+C00259,2024-09-21,55,Month-to-month,Electronic check,Fiber,3,75.19,1,0,no
+C00260,2024-10-28,56,Month-to-month,Electronic check,DSL,2,48.89,2,1,yes
+C00261,2020-08-26,28,Two year,Electronic check,Fiber,52,61.33,1,1,no
+C00262,2024-01-25,47,Month-to-month,Credit card,None,11,20.14,2,1,no
+C00263,2022-12-07,,Month-to-month,Electronic check,DSL,24,55.36,1,2,no
+C00264,2021-09-23,56,One year,Credit card,None,39,26.38,1,1,no
+C00265,2022-12-19,62,Month-to-month,Electronic check,None,24,30.43,1,2,no
+C00266,2024-04-22,52,Month-to-month,Electronic check,DSL,8,56.92,0,1,no
+C00267,2024-09-18,66,Month-to-month,Credit card,DSL,3,51.85,3,0,yes
+C00268,2023-02-07,37,One year,Electronic check,Fiber,22,83.64,3,2,yes
+C00269,2022-10-06,21,One year,Credit card,Fiber,26,77.94,2,2,yes
+C00270,2020-05-20,85,Two year,Credit card,DSL,55,67.69,1,1,no
+C00271,2022-07-08,18,Month-to-month,Bank transfer,None,29,16.84,0,1,yes
+C00272,2021-05-16,59,Month-to-month,Credit card,Fiber,43,72.91,0,0,no
+C00273,2021-03-31,35,Month-to-month,Electronic check,Fiber,45,81.14,1,1,no
+C00274,2024-04-18,33,Month-to-month,Credit card,None,8,22.88,2,1,yes
+C00275,2024-01-10,36,Month-to-month,Credit card,Fiber,11,73.54,2,1,yes
+C00276,2022-05-24,51,Two year,Bank transfer,Fiber,31,71.59,0,0,no
+C00277,2024-06-15,48,Month-to-month,Bank transfer,Fiber,6,74.57,0,1,yes
+C00278,2024-11-28,,Month-to-month,Bank transfer,DSL,1,58.28,1,0,no
+C00279,2024-11-21,64,One year,Bank transfer,DSL,1,45.87,1,2,yes
+C00280,2024-08-27,58,Month-to-month,Electronic check,DSL,4,40.13,1,1,no
+C00281,2023-04-05,74,Month-to-month,Credit card,Fiber,20,82.48,5,0,yes
+C00282,2022-10-24,69,Month-to-month,Bank transfer,Fiber,26,93.94,3,0,no
+C00283,2023-06-02,62,Month-to-month,Bank transfer,None,19,27.56,1,0,no
+C00284,2024-03-19,48,Month-to-month,Bank transfer,Fiber,9,80.61,0,1,no
+C00285,2021-07-14,24,Two year,Bank transfer,DSL,41,50.23,2,0,no
+C00286,2021-07-11,30,One year,Electronic check,None,41,32.46,1,0,no
+C00287,2023-05-29,52,Month-to-month,Credit card,Fiber,19,76.69,1,0,yes
+C00288,2021-11-17,31,Month-to-month,Electronic check,DSL,37,52.42,1,2,yes
+C00289,2022-06-08,44,Month-to-month,Electronic check,DSL,30,55.43,0,3,yes
+C00290,2024-08-27,38,Month-to-month,Bank transfer,Fiber,4,87.69,1,1,no
+C00291,2023-08-10,36,Month-to-month,Credit card,Fiber,16,91.15,6,0,yes
+C00292,2023-01-18,38,Two year,Electronic check,None,23,22.05,2,0,no
+C00293,2024-09-28,21,Month-to-month,Electronic check,Fiber,3,81.72,1,1,yes
+C00294,2022-01-16,34,Two year,Credit card,DSL,35,39.98,2,0,no
+C00295,2024-05-06,56,Month-to-month,Bank transfer,Fiber,7,66.32,3,3,yes
+C00296,2022-12-04,28,One year,Credit card,Fiber,24,,2,0,no
+C00297,2024-10-11,33,Month-to-month,Bank transfer,Fiber,2,80.42,4,0,yes
+C00298,2018-12-21,39,Two year,Electronic check,Fiber,72,72.15,1,2,no
+C00299,2023-01-04,38,Month-to-month,Electronic check,Fiber,23,71.67,2,0,no
+C00300,2023-10-24,42,Month-to-month,Electronic check,DSL,14,56.64,0,1,yes
+C00301,2022-06-14,26,Month-to-month,Bank transfer,DSL,30,36.82,1,2,yes
+C00302,2023-04-13,50,One year,Electronic check,None,20,23.47,0,2,no
+C00303,2021-08-14,31,One year,Credit card,DSL,40,53.78,0,0,no
+C00304,2021-09-04,72,Month-to-month,Electronic check,Fiber,39,74.75,2,0,no
+C00305,2020-09-27,34,Two year,Bank transfer,Fiber,51,76.23,2,2,no
+C00306,2022-03-24,52,One year,Bank transfer,DSL,33,62.13,1,0,no
+C00307,2024-04-08,27,Month-to-month,Credit card,DSL,8,44.61,2,1,yes
+C00308,2022-05-11,33,One year,Electronic check,DSL,31,53.82,2,1,no
+C00309,2021-05-11,24,Two year,Electronic check,None,43,22.52,3,0,no
+C00310,2023-10-22,26,Month-to-month,Credit card,Fiber,14,82.43,2,1,no
+C00311,2024-08-31,29,Month-to-month,Bank transfer,Fiber,4,88.38,2,1,no
+C00312,2021-03-21,37,Two year,Credit card,DSL,45,,1,1,no
+C00313,2023-06-25,56,Month-to-month,Credit card,DSL,18,57.84,0,1,no
+C00314,2024-11-19,39,Month-to-month,Credit card,DSL,1,50.79,2,0,no
+C00315,2021-03-17,49,One year,Credit card,DSL,45,48.95,1,0,no
+C00316,2022-12-24,41,One year,Credit card,Fiber,24,84.61,1,1,no
+C00317,2024-11-27,23,One year,Bank transfer,DSL,1,36.88,3,0,yes
+C00318,2021-10-21,78,Two year,Electronic check,DSL,38,33.14,1,2,no
+C00319,2022-04-10,30,Two year,Credit card,Fiber,32,88.76,0,0,no
+C00320,2022-11-30,36,Month-to-month,Bank transfer,None,25,19.13,1,0,yes
+C00321,2020-01-04,30,Two year,Electronic check,Fiber,59,84.83,2,0,no
+C00322,2019-08-24,23,Two year,Bank transfer,DSL,64,55.95,2,0,no
+C00323,2024-10-25,55,Month-to-month,Credit card,Fiber,2,83.75,2,0,no
+C00324,2024-02-21,45,Month-to-month,Electronic check,DSL,10,47.60,2,0,yes
+C00325,2023-10-22,53,Month-to-month,Electronic check,None,14,25.91,0,3,no
+C00326,2023-09-05,,Month-to-month,Bank transfer,None,15,21.54,1,0,no
+C00327,2021-05-26,59,Two year,Electronic check,Fiber,43,83.05,1,0,no
+C00328,2023-10-30,30,Month-to-month,Electronic check,DSL,14,57.68,0,1,no
+C00329,2023-11-08,,Month-to-month,Electronic check,Fiber,13,64.52,3,2,yes
+C00330,2024-11-27,18,Month-to-month,Credit card,Fiber,1,71.85,1,0,no
+C00331,2022-10-12,51,Month-to-month,Bank transfer,Fiber,26,88.23,1,0,yes
+C00332,2021-11-26,31,One year,Electronic check,None,37,17.89,1,1,yes
+C00333,2020-09-05,63,Two year,Electronic check,DSL,51,53.39,2,3,yes
+C00334,2021-12-08,44,One year,Credit card,Fiber,36,71.27,1,0,no
+C00335,2022-02-25,39,Two year,Bank transfer,None,34,16.40,0,1,no
+C00336,2022-12-08,29,Month-to-month,Credit card,Fiber,24,75.75,0,0,no
+C00337,2020-04-06,39,Two year,Bank transfer,Fiber,56,86.14,1,0,no
+C00338,2020-04-19,18,Two year,Electronic check,DSL,56,45.35,2,0,no
+C00339,2022-10-22,21,Month-to-month,Credit card,None,26,22.27,1,0,no
+C00340,2024-11-09,42,Month-to-month,Electronic check,DSL,1,51.00,1,2,no
+C00341,2021-11-29,38,One year,Bank transfer,DSL,37,56.17,3,1,no
+C00342,2022-06-09,50,One year,Electronic check,None,30,15.00,2,1,no
+C00343,2023-03-07,32,One year,Electronic check,Fiber,21,75.87,0,2,yes
+C00344,2023-12-21,56,Month-to-month,Electronic check,DSL,12,59.22,0,1,yes
+C00345,2023-09-09,26,Month-to-month,Credit card,Fiber,15,,2,1,yes
+C00346,2024-08-27,32,Month-to-month,Credit card,DSL,4,46.36,4,0,no
+C00347,2018-12-28,47,Two year,Credit card,DSL,72,43.38,3,0,no
+C00348,2021-04-04,35,Two year,Bank transfer,None,44,15.00,1,1,no
+C00349,2022-02-10,41,Month-to-month,Bank transfer,Fiber,34,78.49,0,0,yes
+C00350,2024-06-23,78,Month-to-month,Credit card,Fiber,6,70.80,4,1,yes
+C00351,2021-09-20,51,Month-to-month,Credit card,Fiber,39,85.98,3,0,yes
+C00352,2020-08-24,59,Two year,Credit card,Fiber,52,83.24,2,0,no
+C00353,2023-08-21,18,Month-to-month,Bank transfer,Fiber,16,79.51,1,0,no
+C00354,2022-05-11,51,Month-to-month,Credit card,None,31,28.41,2,0,no
+C00355,2024-07-28,39,Month-to-month,Electronic check,DSL,5,53.70,2,1,no
+C00356,2024-04-12,49,Month-to-month,Electronic check,None,8,32.36,1,1,no
+C00357,2022-07-14,60,One year,Bank transfer,DSL,29,61.83,1,1,no
+C00358,2022-12-29,18,Month-to-month,Bank transfer,Fiber,24,85.54,0,2,yes
+C00359,2022-02-21,46,Two year,Electronic check,DSL,34,41.07,2,0,no
+C00360,2023-08-12,35,Two year,Credit card,Fiber,16,74.38,2,0,no
+C00361,2024-03-29,52,Month-to-month,Credit card,None,9,21.75,0,1,no
+C00362,2021-05-24,56,Month-to-month,Credit card,Fiber,43,71.57,2,0,yes
+C00363,2023-07-12,43,Month-to-month,Bank transfer,None,17,32.89,3,0,no
+C00364,2023-10-19,47,Month-to-month,Credit card,DSL,14,52.78,1,1,no
+C00365,2019-12-18,18,Two year,Electronic check,Fiber,60,94.22,1,1,no
+C00366,2021-04-14,30,Month-to-month,Credit card,None,44,36.08,2,0,no
+C00367,2021-02-22,66,One year,Bank transfer,Fiber,46,69.71,1,1,no
+C00368,2024-07-29,32,Month-to-month,Credit card,None,5,34.71,2,1,yes
+C00369,2022-01-05,45,Month-to-month,Bank transfer,Fiber,35,80.63,0,0,no
+C00370,2024-03-14,48,Month-to-month,Electronic check,DSL,9,,2,2,yes
+C00371,2024-07-23,27,Month-to-month,Bank transfer,DSL,5,50.23,3,2,yes
+C00372,2020-12-15,38,Two year,Electronic check,Fiber,48,84.48,0,1,no
+C00373,2024-03-30,58,Month-to-month,Bank transfer,Fiber,9,64.59,1,0,no
+C00374,2023-02-27,36,Month-to-month,Credit card,Fiber,22,79.59,1,0,no
+C00375,2021-02-02,28,Two year,Credit card,Fiber,46,100.26,0,2,no
+C00376,2019-11-17,36,Two year,Bank transfer,DSL,61,44.56,1,0,no
+C00377,2024-04-11,34,Month-to-month,Bank transfer,Fiber,8,88.39,3,2,yes
+C00378,2024-11-10,43,Month-to-month,Credit card,Fiber,1,77.70,3,1,yes
+C00379,2020-09-08,49,Month-to-month,Electronic check,DSL,51,50.16,1,1,no
+C00380,2023-01-16,47,One year,Electronic check,Fiber,23,69.48,0,0,no
+C00381,2024-07-29,36,Month-to-month,Credit card,Fiber,5,96.67,1,0,no
+C00382,2020-10-21,52,One year,Credit card,None,50,15.71,1,0,no
+C00383,2024-11-17,60,Month-to-month,Credit card,None,1,29.79,2,1,yes
+C00384,2023-11-12,57,Month-to-month,Credit card,DSL,13,51.01,2,0,no
+C00385,2019-01-18,75,Two year,Electronic check,None,71,27.37,1,1,no
+C00386,2021-07-16,18,Month-to-month,Electronic check,None,41,18.45,3,0,no
+C00387,2023-02-16,47,Month-to-month,Bank transfer,DSL,22,48.18,1,2,no
+C00388,2024-07-25,55,Month-to-month,Bank transfer,Fiber,5,69.55,1,0,no
+C00389,2022-09-15,51,Two year,Bank transfer,Fiber,27,68.71,0,1,no
+C00390,2023-03-16,45,One year,Credit card,Fiber,21,64.98,3,0,yes
+C00391,2024-02-04,65,One year,Credit card,DSL,10,34.16,0,1,no
+C00392,2021-01-03,47,One year,Credit card,Fiber,47,68.54,0,0,no
+C00393,2020-09-07,27,One year,Electronic check,Fiber,51,84.12,1,0,no
+C00394,2023-08-23,18,Month-to-month,Electronic check,DSL,16,33.03,3,1,yes
+C00395,2024-11-14,31,Month-to-month,Bank transfer,Fiber,1,74.43,0,1,no
+C00396,2024-11-24,26,Month-to-month,Bank transfer,None,1,35.55,2,0,no
+C00397,2021-08-25,18,One year,Electronic check,DSL,40,35.34,6,1,no
+C00398,2023-04-18,56,Month-to-month,Electronic check,DSL,20,51.34,2,1,yes
+C00399,2024-10-17,40,Month-to-month,Bank transfer,Fiber,2,91.44,0,2,yes
+C00400,2022-01-12,62,Month-to-month,Electronic check,Fiber,35,74.93,0,1,no
+C00401,2021-02-12,43,Two year,Electronic check,DSL,46,55.75,1,0,no
+C00402,2024-08-23,35,Month-to-month,Credit card,DSL,4,71.54,4,0,yes
+C00403,2023-12-27,47,Month-to-month,Electronic check,DSL,12,50.47,1,1,no
+C00404,2024-04-07,52,Month-to-month,Credit card,DSL,8,53.30,1,0,no
+C00405,2023-07-20,48,Month-to-month,Credit card,Fiber,17,64.70,1,0,no
+C00406,2020-03-28,41,Month-to-month,Electronic check,DSL,57,42.75,2,1,no
+C00407,2022-09-14,51,One year,Credit card,Fiber,27,57.60,1,0,no
+C00408,2019-12-13,55,Two year,Credit card,None,60,30.39,2,0,no
+C00409,2023-12-01,18,Month-to-month,Electronic check,DSL,13,58.94,1,0,no
+C00410,2021-11-13,57,Month-to-month,Bank transfer,Fiber,37,67.15,0,0,no
+C00411,2020-05-23,56,One year,Bank transfer,Fiber,55,90.32,2,0,no
+C00412,2023-02-15,58,Month-to-month,Electronic check,Fiber,22,88.11,0,0,no
+C00413,2024-11-28,34,Month-to-month,Bank transfer,Fiber,1,84.75,1,1,no
+C00414,2022-01-03,24,Two year,Credit card,None,35,29.61,1,0,no
+C00415,2022-01-13,57,Month-to-month,Electronic check,None,35,15.00,1,4,no
+C00416,2024-02-23,50,Month-to-month,Credit card,DSL,10,58.11,0,0,no
+C00417,2024-02-21,,Month-to-month,Electronic check,None,10,25.57,1,1,no
+C00418,2021-05-30,71,One year,Electronic check,Fiber,43,58.74,1,1,no
+C00419,2024-09-14,47,Month-to-month,Electronic check,DSL,3,68.70,2,1,no
+C00420,2023-12-10,35,Month-to-month,Bank transfer,Fiber,12,93.90,0,1,no
+C00421,2020-08-17,59,One year,Bank transfer,Fiber,52,89.91,3,0,no
+C00422,2024-04-11,45,Month-to-month,Bank transfer,DSL,8,49.06,2,0,no
+C00423,2023-11-18,44,Month-to-month,Credit card,Fiber,13,79.45,2,2,no
+C00424,2022-07-24,51,Month-to-month,Credit card,Fiber,29,85.70,1,0,no
+C00425,2022-01-20,70,Month-to-month,Electronic check,DSL,35,44.35,2,2,yes
+C00426,2024-11-04,54,Month-to-month,Electronic check,Fiber,1,81.49,0,2,no
+C00427,2021-02-26,49,One year,Electronic check,DSL,46,53.83,2,2,no
+C00428,2023-11-28,42,One year,Credit card,DSL,13,49.38,1,0,yes
+C00429,2022-12-18,69,Month-to-month,Electronic check,None,24,15.00,2,2,yes
+C00430,2021-04-27,28,Two year,Credit card,None,44,15.00,0,1,no
+C00431,2023-05-01,27,Month-to-month,Credit card,DSL,20,67.62,1,1,no
+C00432,2022-10-26,46,One year,Bank transfer,Fiber,26,65.37,1,0,no
+C00433,2021-02-03,72,Two year,Credit card,None,46,33.79,1,0,no
+C00434,2020-06-12,57,Month-to-month,Electronic check,DSL,54,55.60,0,0,no
+C00435,2024-11-23,51,Month-to-month,Credit card,Fiber,1,94.47,0,0,no
+C00436,2024-01-12,57,Month-to-month,Credit card,DSL,11,70.59,1,0,yes
+C00437,2023-06-05,18,Month-to-month,Electronic check,DSL,18,46.59,1,0,no
+C00438,2021-03-24,52,Two year,Electronic check,Fiber,45,72.95,1,2,no
+C00439,2024-07-21,33,Month-to-month,Electronic check,DSL,5,60.16,1,1,no
+C00440,2024-01-06,28,One year,Electronic check,Fiber,11,88.42,3,1,no
+C00441,2023-01-07,,Month-to-month,Electronic check,None,23,27.99,5,2,yes
+C00442,2024-04-13,74,Month-to-month,Electronic check,Fiber,8,67.70,2,1,yes
+C00443,2020-09-29,44,Two year,Credit card,DSL,51,50.37,1,1,no
+C00444,2020-09-12,53,Two year,Credit card,Fiber,51,75.84,0,1,no
+C00445,2024-10-12,41,Month-to-month,Credit card,DSL,2,41.43,0,1,yes
+C00446,2024-07-19,67,Month-to-month,Bank transfer,DSL,5,66.21,1,0,no
+C00447,2024-06-05,57,Month-to-month,Bank transfer,Fiber,6,83.92,0,1,no
+C00448,2018-12-09,62,Two year,Electronic check,Fiber,72,76.55,3,1,no
+C00449,2022-06-22,46,Two year,Electronic check,DSL,30,49.12,2,0,no
+C00450,2023-07-27,55,Month-to-month,Electronic check,Fiber,17,81.04,1,0,no
+C00451,2022-12-23,62,Month-to-month,Electronic check,DSL,24,62.71,0,3,no
+C00452,2023-06-17,55,Two year,Electronic check,DSL,18,66.02,1,1,no
+C00453,2024-09-13,55,Month-to-month,Electronic check,DSL,3,36.35,2,2,no
+C00454,2020-10-10,42,Month-to-month,Credit card,Fiber,50,84.75,0,1,yes
+C00455,2021-10-15,49,One year,Electronic check,Fiber,38,79.74,1,1,no
+C00456,2021-01-05,77,One year,Bank transfer,Fiber,47,53.96,1,2,no
+C00457,2020-02-23,69,Two year,Bank transfer,Fiber,58,72.36,0,0,no
+C00458,2022-10-29,28,One year,Electronic check,DSL,26,54.91,0,3,no
+C00459,2021-05-08,39,One year,Bank transfer,Fiber,43,76.89,1,0,no
+C00460,2022-11-15,18,One year,Electronic check,Fiber,25,79.03,2,2,no
+C00461,2022-10-04,38,One year,Bank transfer,None,26,15.00,0,0,no
+C00462,2023-02-26,,One year,Credit card,Fiber,22,64.61,1,1,no
+C00463,2022-12-28,42,Month-to-month,Credit card,None,24,,0,1,no
+C00464,2020-08-10,37,Two year,Credit card,Fiber,52,82.02,4,0,no
+C00465,2022-05-28,70,One year,Credit card,None,31,19.51,4,1,no
+C00466,2022-09-11,26,Month-to-month,Credit card,DSL,27,45.81,1,2,yes
+C00467,2021-12-17,33,One year,Credit card,DSL,36,69.51,0,0,no
+C00468,2021-04-21,39,One year,Credit card,Fiber,44,85.51,1,0,no
+C00469,2022-03-13,61,One year,Electronic check,DSL,33,56.49,1,1,no
+C00470,2023-01-16,49,Month-to-month,Electronic check,Fiber,23,81.62,1,1,no
+C00471,2023-11-16,69,Month-to-month,Credit card,Fiber,13,81.00,0,3,no
+C00472,2022-11-27,42,One year,Electronic check,Fiber,25,77.60,2,1,no
+C00473,2023-07-09,41,Month-to-month,Electronic check,None,17,24.09,2,4,yes
+C00474,2023-09-10,48,Month-to-month,Credit card,Fiber,15,80.79,0,0,yes
+C00475,2024-05-20,23,Month-to-month,Credit card,DSL,7,41.01,0,1,yes
+C00476,2021-12-27,44,Month-to-month,Electronic check,Fiber,36,77.34,1,0,yes
+C00477,2023-08-05,37,One year,Credit card,DSL,16,52.29,1,0,no
+C00478,2024-04-11,44,Month-to-month,Credit card,DSL,8,41.91,0,0,no
+C00479,2024-02-07,64,Month-to-month,Electronic check,Fiber,10,83.49,2,1,yes
+C00480,2020-05-14,56,Two year,Credit card,DSL,55,49.63,3,0,no
+C00481,2021-08-21,82,One year,Bank transfer,Fiber,40,82.69,0,1,no
+C00482,2023-10-12,24,Month-to-month,Credit card,DSL,14,66.50,2,0,yes
+C00483,2020-02-12,59,Month-to-month,Credit card,DSL,58,55.23,2,0,no
+C00484,2024-11-15,47,Month-to-month,Electronic check,DSL,1,56.22,2,2,yes
+C00485,2022-09-10,72,Two year,Credit card,None,27,15.00,0,0,no
+C00486,2023-11-16,,Month-to-month,Electronic check,DSL,13,38.50,0,1,yes
+C00487,2020-09-16,31,Two year,Credit card,None,51,21.92,1,0,no
+C00488,2024-02-11,68,Month-to-month,Electronic check,Fiber,10,77.79,1,0,yes
+C00489,2024-09-21,23,Month-to-month,Electronic check,None,3,25.90,1,2,yes
+C00490,2024-09-19,45,Month-to-month,Bank transfer,Fiber,3,75.88,1,0,yes
+C00491,2021-10-13,18,Month-to-month,Credit card,DSL,38,53.04,1,0,no
+C00492,2022-07-07,30,Month-to-month,Electronic check,Fiber,29,81.92,0,0,no
+C00493,2021-07-18,26,Month-to-month,Bank transfer,Fiber,41,,1,0,no
+C00494,2023-02-16,19,One year,Bank transfer,DSL,22,65.96,3,1,no
+C00495,2022-02-27,69,Two year,Credit card,Fiber,34,66.54,3,2,no
+C00496,2021-04-22,45,Two year,Credit card,Fiber,44,78.96,2,0,no
+C00497,2019-09-23,45,One year,Credit card,None,63,15.00,1,1,no
+C00498,2020-09-08,47,One year,Electronic check,DSL,51,41.37,0,0,no
+C00499,2019-09-26,58,Month-to-month,Credit card,Fiber,63,70.23,1,0,no
+C00500,2024-08-14,45,Month-to-month,Bank transfer,DSL,4,,0,0,no
+C00501,2023-02-19,35,One year,Electronic check,None,22,25.91,1,3,no
+C00502,2023-06-07,45,Month-to-month,Bank transfer,None,18,23.56,0,0,no
+C00503,2023-05-27,74,One year,Credit card,DSL,19,43.29,4,0,no
+C00504,2021-01-05,28,Two year,Bank transfer,Fiber,47,78.93,2,2,yes
+C00505,2023-07-25,40,Month-to-month,Bank transfer,DSL,17,86.01,1,0,yes
+C00506,2022-06-09,40,Month-to-month,Bank transfer,Fiber,30,89.19,3,0,yes
+C00507,2023-12-20,56,One year,Credit card,DSL,12,52.12,1,0,no
+C00508,2022-03-07,43,One year,Bank transfer,Fiber,33,86.57,0,2,no
+C00509,2024-05-08,71,Month-to-month,Electronic check,Fiber,7,72.05,2,2,yes
+C00510,2024-04-11,55,Month-to-month,Credit card,DSL,8,36.96,2,0,yes
+C00511,2022-05-25,22,One year,Electronic check,Fiber,31,66.36,2,2,no
+C00512,2024-01-08,43,Month-to-month,Credit card,DSL,11,54.00,1,0,no
+C00513,2022-09-25,19,Month-to-month,Electronic check,DSL,27,39.81,1,2,yes
+C00514,2024-11-03,59,Month-to-month,Bank transfer,Fiber,1,82.39,3,0,no
+C00515,2022-12-13,39,Month-to-month,Electronic check,Fiber,24,90.34,0,2,no
+C00516,2023-05-03,25,One year,Electronic check,None,20,23.84,2,2,yes
+C00517,2020-07-14,53,Two year,Credit card,None,53,15.00,1,1,no
+C00518,2022-02-14,32,Month-to-month,Credit card,None,34,27.19,1,0,no
+C00519,2024-07-26,18,Month-to-month,Electronic check,Fiber,5,81.48,2,1,yes
+C00520,2022-01-09,44,One year,Electronic check,None,35,32.89,2,1,no
+C00521,2024-05-22,46,Month-to-month,Bank transfer,DSL,7,58.77,2,1,no
+C00522,2024-01-04,61,Month-to-month,Electronic check,Fiber,11,76.34,2,0,no
+C00523,2021-10-28,36,Month-to-month,Credit card,DSL,38,49.48,2,0,no
+C00524,2024-09-29,68,Month-to-month,Bank transfer,Fiber,3,74.84,1,1,yes
+C00525,2023-05-21,43,Month-to-month,Electronic check,DSL,19,48.03,0,1,no
+C00526,2020-03-08,55,Two year,Bank transfer,DSL,57,33.69,1,0,no
+C00527,2024-04-08,50,Month-to-month,Bank transfer,DSL,8,42.28,2,1,yes
+C00528,2024-02-11,56,Month-to-month,Credit card,Fiber,10,51.79,0,0,yes
+C00529,2022-08-06,60,One year,Credit card,None,28,35.80,1,1,no
+C00530,2023-12-23,56,Month-to-month,Electronic check,None,12,30.58,1,1,yes
+C00531,2022-02-26,20,One year,Bank transfer,Fiber,34,78.79,0,0,no
+C00532,2024-11-06,52,Month-to-month,Electronic check,None,1,26.89,1,0,yes
+C00533,2024-04-22,29,Month-to-month,Credit card,Fiber,8,86.99,1,0,yes
+C00534,2022-09-17,,One year,Bank transfer,DSL,27,64.29,1,0,no
+C00535,2024-06-07,66,Month-to-month,Electronic check,DSL,6,56.32,3,1,yes
+C00536,2024-07-18,47,Month-to-month,Credit card,Fiber,5,74.97,1,0,yes
+C00537,2021-07-31,38,One year,Electronic check,Fiber,41,74.40,1,2,no
+C00538,2024-06-10,39,Month-to-month,Electronic check,Fiber,6,78.88,1,2,no
+C00539,2023-07-20,42,Month-to-month,Credit card,Fiber,17,70.87,0,1,yes
+C00540,2021-08-22,62,One year,Electronic check,Fiber,40,75.18,0,1,no
+C00541,2022-02-09,39,Two year,Bank transfer,Fiber,34,83.01,1,1,no
+C00542,2022-01-17,62,Month-to-month,Bank transfer,Fiber,35,97.92,2,0,no
+C00543,2023-12-12,57,Month-to-month,Electronic check,Fiber,12,79.63,3,1,yes
+C00544,2023-12-05,63,Month-to-month,Credit card,DSL,12,58.11,1,0,no
+C00545,2023-07-18,33,Month-to-month,Electronic check,Fiber,17,82.60,0,0,no
+C00546,2021-03-29,66,Two year,Electronic check,DSL,45,52.92,3,1,no
+C00547,2023-08-16,57,Month-to-month,Electronic check,None,16,18.90,1,2,yes
+C00548,2022-10-09,53,Month-to-month,Bank transfer,DSL,26,48.00,0,0,no
+C00549,2021-12-23,37,Two year,Electronic check,DSL,36,50.20,4,1,no
+C00550,2023-05-23,24,Month-to-month,Bank transfer,Fiber,19,86.20,1,0,no
+C00551,2022-06-20,26,Two year,Electronic check,DSL,30,49.25,1,1,no
+C00552,2021-10-22,48,One year,Electronic check,Fiber,38,89.09,6,1,yes
+C00553,2019-03-13,47,Month-to-month,Credit card,Fiber,69,86.14,2,0,no
+C00554,2024-03-02,26,Month-to-month,Electronic check,None,10,29.48,2,1,no
+C00555,2022-05-14,69,One year,Credit card,DSL,31,63.03,0,2,no
+C00556,2021-03-25,51,Two year,Credit card,Fiber,45,70.44,2,1,no
+C00557,2022-11-11,30,Month-to-month,Electronic check,None,25,19.19,3,1,yes
+C00558,2024-07-26,60,Month-to-month,Electronic check,DSL,5,42.53,2,1,no
+C00559,2020-08-06,57,Two year,Electronic check,DSL,52,44.05,0,2,no
+C00560,2023-10-16,55,One year,Electronic check,DSL,14,44.91,1,1,no
+C00561,2024-05-05,26,Month-to-month,Bank transfer,Fiber,7,79.70,2,2,yes
+C00562,2020-12-30,29,One year,Credit card,Fiber,48,97.82,1,0,no
+C00563,2022-08-29,30,One year,Electronic check,None,28,15.00,0,1,no
+C00564,2022-07-27,35,Two year,Electronic check,Fiber,29,100.01,2,1,no
+C00565,2021-07-06,59,Two year,Electronic check,DSL,41,57.06,0,1,no
+C00566,2024-02-04,63,Month-to-month,Electronic check,None,10,17.23,1,0,no
+C00567,2021-08-14,44,Month-to-month,Credit card,Fiber,40,76.09,4,0,no
+C00568,2022-12-06,34,Month-to-month,Credit card,DSL,24,58.10,6,0,yes
+C00569,2021-09-16,38,Month-to-month,Electronic check,Fiber,39,72.50,2,2,yes
+C00570,2024-05-22,49,Month-to-month,Bank transfer,Fiber,7,73.87,1,0,yes
+C00571,2020-10-11,49,One year,Credit card,Fiber,50,68.15,2,0,no
+C00572,2024-05-06,45,Month-to-month,Bank transfer,DSL,7,56.74,1,0,yes
+C00573,2021-02-26,71,Month-to-month,Credit card,Fiber,46,88.88,0,0,no
+C00574,2024-03-23,75,Month-to-month,Credit card,Fiber,9,72.40,2,1,yes
+C00575,2022-10-12,70,One year,Credit card,DSL,26,67.51,1,0,no
+C00576,2020-03-11,24,One year,Credit card,None,57,21.85,1,0,no
+C00577,2021-04-29,23,Month-to-month,Electronic check,DSL,44,50.50,3,1,yes
+C00578,2020-08-27,52,Two year,Bank transfer,Fiber,52,73.22,1,0,no
+C00579,2022-11-09,49,Month-to-month,Bank transfer,Fiber,25,73.85,0,0,no
+C00580,2022-01-25,39,One year,Electronic check,None,35,19.38,2,1,no
+C00581,2021-12-14,37,One year,Bank transfer,DSL,36,51.43,2,0,no
+C00582,2020-11-10,38,Two year,Credit card,DSL,49,41.61,1,1,no
+C00583,2021-12-21,39,Month-to-month,Bank transfer,None,36,18.43,2,0,no
+C00584,2021-02-04,38,One year,Bank transfer,DSL,46,37.51,3,0,yes
+C00585,2024-09-17,29,Month-to-month,Electronic check,Fiber,3,79.30,0,1,yes
+C00586,2024-11-06,31,Month-to-month,Electronic check,Fiber,1,79.39,1,0,no
+C00587,2024-11-11,58,Month-to-month,Electronic check,Fiber,1,82.10,2,2,yes
+C00588,2023-04-20,28,Month-to-month,Bank transfer,DSL,20,50.70,0,0,no
+C00589,2020-11-07,36,One year,Credit card,Fiber,49,74.92,0,0,no
+C00590,2024-10-08,67,Month-to-month,Bank transfer,None,2,22.96,0,0,no
+C00591,2022-07-30,64,Month-to-month,Bank transfer,Fiber,29,78.33,0,1,no
+C00592,2021-07-07,36,One year,Credit card,Fiber,41,75.58,2,0,no
+C00593,2023-10-06,35,Month-to-month,Credit card,None,14,31.35,1,0,no
+C00594,2024-08-28,53,Month-to-month,Electronic check,DSL,4,43.17,1,1,yes
+C00595,2022-06-13,18,Month-to-month,Credit card,DSL,30,35.65,1,1,no
+C00596,2022-06-29,39,One year,Credit card,DSL,30,48.89,2,0,no
+C00597,2019-09-27,25,Two year,Bank transfer,DSL,63,53.07,0,0,no
+C00598,2021-05-18,47,One year,Credit card,None,43,15.68,1,0,no
+C00599,2023-12-31,53,Month-to-month,Credit card,Fiber,12,80.95,1,0,no
+C00600,2022-12-21,37,One year,Bank transfer,DSL,24,47.04,2,0,no
+C00601,2021-09-15,,One year,Credit card,Fiber,39,88.42,0,0,no
+C00602,2024-06-29,39,Month-to-month,Electronic check,Fiber,6,84.07,1,1,yes
+C00603,2022-01-18,42,Two year,Credit card,None,35,27.38,5,0,no
+C00604,2022-11-13,30,Month-to-month,Bank transfer,Fiber,25,79.24,0,0,yes
+C00605,2023-06-23,48,Month-to-month,Bank transfer,Fiber,18,81.51,0,0,no
+C00606,2021-03-28,32,Two year,Credit card,Fiber,45,68.20,0,1,no
+C00607,2024-01-19,27,Month-to-month,Electronic check,DSL,11,57.90,4,1,yes
+C00608,2022-07-12,24,Month-to-month,Credit card,None,29,15.78,2,1,no
+C00609,2024-11-20,67,Month-to-month,Electronic check,None,1,15.01,0,0,no
+C00610,2024-05-30,24,Month-to-month,Electronic check,DSL,7,,0,0,no
+C00611,2024-10-24,39,Month-to-month,Bank transfer,None,2,15.00,0,0,no
+C00612,2021-06-23,47,Two year,Credit card,DSL,42,33.04,0,0,no
+C00613,2021-12-05,31,One year,Electronic check,DSL,36,57.54,1,2,yes
+C00614,2024-04-19,31,Month-to-month,Credit card,Fiber,8,64.69,0,0,no
+C00615,2021-09-17,35,Two year,Credit card,Fiber,39,80.57,1,1,no
+C00616,2024-11-05,20,Month-to-month,Electronic check,DSL,1,53.39,0,1,yes
+C00617,2020-03-07,28,Two year,Electronic check,DSL,57,59.84,1,1,no
+C00618,2021-12-30,,Two year,Bank transfer,Fiber,36,72.60,2,0,no
+C00619,2020-02-17,31,Two year,Electronic check,Fiber,58,56.09,1,2,no
+C00620,2022-03-01,53,One year,Electronic check,Fiber,34,77.43,1,1,yes
+C00621,2021-11-28,53,One year,Credit card,DSL,37,58.93,1,0,yes
+C00622,2021-08-19,33,Month-to-month,Bank transfer,Fiber,40,73.40,0,0,no
+C00623,2022-03-24,37,Month-to-month,Credit card,DSL,33,36.45,1,1,no
+C00624,2024-10-31,48,Month-to-month,Credit card,DSL,2,38.24,2,0,no
+C00625,2023-11-15,41,Month-to-month,Credit card,DSL,13,52.17,1,0,yes
+C00626,2020-09-18,48,Two year,Credit card,Fiber,51,82.58,1,1,no
+C00627,2021-11-26,59,One year,Credit card,Fiber,37,68.00,1,1,no
+C00628,2022-06-20,57,One year,Bank transfer,DSL,30,55.09,2,0,no
+C00629,2024-10-08,43,Month-to-month,Bank transfer,Fiber,2,79.83,0,0,no
+C00630,2021-10-13,36,One year,Electronic check,DSL,38,62.86,2,0,no
+C00631,2022-03-24,47,Two year,Bank transfer,DSL,33,55.99,0,0,no
+C00632,2024-01-14,51,Month-to-month,Credit card,None,11,37.94,0,0,no
+C00633,2024-01-13,45,Month-to-month,Electronic check,DSL,11,39.26,1,0,no
+C00634,2024-07-02,18,Month-to-month,Electronic check,DSL,6,39.52,1,2,yes
+C00635,2024-02-18,29,One year,Electronic check,None,10,36.53,2,1,no
+C00636,2022-09-23,56,One year,Electronic check,Fiber,27,76.75,2,0,no
+C00637,2022-10-09,46,Month-to-month,Credit card,Fiber,26,76.87,0,1,no
+C00638,2020-10-28,27,Two year,Credit card,None,50,22.03,2,1,no
+C00639,2022-02-28,57,Month-to-month,Electronic check,Fiber,34,88.62,1,0,yes
+C00640,2024-05-29,51,Month-to-month,Credit card,None,7,37.13,1,1,no
+C00641,2024-02-07,62,Month-to-month,Credit card,DSL,10,47.28,3,0,yes
+C00642,2022-02-03,60,Two year,Bank transfer,Fiber,34,77.81,2,0,no
+C00643,2023-03-19,38,One year,Credit card,Fiber,21,84.28,2,0,no
+C00644,2024-02-12,32,One year,Bank transfer,DSL,10,27.60,1,0,no
+C00645,2021-08-01,19,One year,Bank transfer,None,41,21.31,1,2,no
+C00646,2023-12-08,66,Month-to-month,Credit card,None,12,32.79,0,0,no
+C00647,2023-09-22,68,Month-to-month,Bank transfer,DSL,15,53.60,0,0,no
+C00648,2023-11-21,34,Month-to-month,Bank transfer,Fiber,13,84.85,0,0,yes
+C00649,2019-11-14,57,Month-to-month,Credit card,Fiber,61,92.26,1,1,no
+C00650,2021-01-16,42,Month-to-month,Bank transfer,DSL,47,57.68,1,1,no
+C00651,2023-04-25,47,Month-to-month,Electronic check,Fiber,20,78.84,2,1,yes
+C00652,2023-11-17,18,Month-to-month,Bank transfer,Fiber,13,76.55,0,0,no
+C00653,2023-03-28,42,One year,Bank transfer,DSL,21,49.63,0,1,no
+C00654,2023-12-08,53,Two year,Electronic check,Fiber,12,78.41,2,2,yes
+C00655,2021-05-13,52,Month-to-month,Electronic check,DSL,43,46.74,2,2,yes
+C00656,2024-07-01,21,Month-to-month,Credit card,None,6,30.18,0,0,no
+C00657,2024-11-10,47,Month-to-month,Electronic check,DSL,1,37.59,2,3,yes
+C00658,2022-08-29,24,Month-to-month,Electronic check,Fiber,28,90.14,2,1,yes
+C00659,2024-08-01,18,Month-to-month,Bank transfer,Fiber,5,89.26,1,0,yes
+C00660,2020-10-17,51,Two year,Credit card,DSL,50,50.15,2,1,no
+C00661,2022-05-14,48,Month-to-month,Electronic check,None,31,19.30,0,0,no
+C00662,2024-11-26,38,One year,Credit card,DSL,1,35.89,0,0,no
+C00663,2023-12-08,50,Month-to-month,Electronic check,Fiber,12,68.96,0,0,no
+C00664,2023-12-30,,Month-to-month,Credit card,DSL,12,58.34,2,0,yes
+C00665,2020-06-01,43,Two year,Electronic check,Fiber,55,76.36,2,1,no
+C00666,2022-11-24,47,Month-to-month,Credit card,DSL,25,63.47,0,1,no
+C00667,2024-11-24,46,Month-to-month,Electronic check,Fiber,1,83.30,2,3,yes
+C00668,2023-04-30,25,Month-to-month,Credit card,DSL,20,52.59,0,1,yes
+C00669,2024-03-12,24,Month-to-month,Bank transfer,Fiber,9,94.27,0,0,yes
+C00670,2022-02-23,31,Month-to-month,Credit card,DSL,34,42.78,1,1,no
+C00671,2024-02-19,21,Month-to-month,Credit card,DSL,10,56.53,3,2,yes
+C00672,2020-09-24,54,One year,Electronic check,Fiber,51,64.81,2,0,no
+C00673,2021-03-09,33,Month-to-month,Electronic check,DSL,45,44.12,1,1,no
+C00674,2019-06-15,49,Two year,Electronic check,DSL,66,66.59,3,2,no
+C00675,2023-07-17,31,Month-to-month,Credit card,Fiber,17,73.41,1,0,yes
+C00676,2022-12-17,47,One year,Bank transfer,Fiber,24,70.87,2,2,no
+C00677,2018-12-19,27,Month-to-month,Electronic check,Fiber,72,79.64,3,2,yes
+C00678,2023-11-24,48,Month-to-month,Electronic check,DSL,13,37.41,1,1,yes
+C00679,2024-10-21,21,Month-to-month,Electronic check,Fiber,2,96.39,0,0,no
+C00680,2021-09-30,26,One year,Electronic check,DSL,39,47.26,1,1,no
+C00681,2024-05-20,42,Month-to-month,Credit card,DSL,7,70.47,0,0,no
+C00682,2023-07-29,20,Month-to-month,Bank transfer,None,17,15.00,0,2,no
+C00683,2024-10-16,33,Month-to-month,Electronic check,Fiber,2,91.73,5,1,yes
+C00684,2024-08-28,53,Month-to-month,Electronic check,DSL,4,54.90,3,1,yes
+C00685,2023-05-22,27,Month-to-month,Credit card,DSL,19,44.63,0,0,no
+C00686,2018-12-19,39,Two year,Bank transfer,Fiber,72,62.98,0,1,no
+C00687,2020-03-28,,One year,Credit card,Fiber,57,73.84,1,0,no
+C00688,2024-03-13,55,Month-to-month,Electronic check,None,9,24.41,2,1,no
+C00689,2022-05-07,60,Two year,Bank transfer,DSL,31,44.77,2,1,no
+C00690,2021-05-10,41,Two year,Electronic check,None,43,34.79,2,0,no
+C00691,2021-01-22,41,One year,Electronic check,Fiber,47,,0,1,no
+C00692,2024-06-07,37,Month-to-month,Credit card,Fiber,6,83.84,0,0,no
+C00693,2021-07-25,18,Two year,Bank transfer,None,41,15.00,1,0,no
+C00694,2022-09-30,40,Two year,Credit card,Fiber,27,85.06,0,0,no
+C00695,2021-09-22,41,Month-to-month,Electronic check,Fiber,39,79.99,2,1,yes
+C00696,2024-06-14,31,Month-to-month,Bank transfer,Fiber,6,82.73,1,0,no
+C00697,2024-04-06,44,Month-to-month,Electronic check,DSL,8,52.27,2,1,no
+C00698,2023-03-12,46,Month-to-month,Bank transfer,DSL,21,52.46,0,0,no
+C00699,2021-03-09,44,One year,Electronic check,Fiber,45,62.08,0,2,no
+C00700,2020-08-07,61,One year,Credit card,None,52,18.45,2,1,no
+C00701,2023-12-31,40,Month-to-month,Bank transfer,None,12,,1,0,no
+C00702,2024-03-12,69,Month-to-month,Bank transfer,Fiber,9,85.72,2,0,yes
+C00703,2020-12-25,18,One year,Credit card,DSL,48,59.65,1,0,no
+C00704,2024-11-28,25,Month-to-month,Electronic check,DSL,1,52.67,1,0,no
+C00705,2023-03-02,75,Month-to-month,Credit card,DSL,22,44.66,1,2,no
+C00706,2022-10-12,26,Month-to-month,Electronic check,Fiber,26,75.11,0,1,no
+C00707,2023-01-29,44,One year,Bank transfer,DSL,23,45.59,2,0,no
+C00708,2024-09-25,59,Month-to-month,Electronic check,None,3,31.01,0,0,no
+C00709,2021-02-03,33,One year,Bank transfer,Fiber,46,66.79,0,2,no
+C00710,2019-02-27,21,Month-to-month,Credit card,Fiber,70,75.04,3,2,yes
+C00711,2020-06-19,31,Two year,Credit card,Fiber,54,78.32,0,0,no
+C00712,2022-05-24,28,Month-to-month,Electronic check,Fiber,31,77.84,2,3,yes
+C00713,2023-05-22,44,One year,Credit card,Fiber,19,71.56,1,0,no
+C00714,2023-06-23,33,One year,Electronic check,Fiber,18,81.79,2,0,no
+C00715,2024-01-24,56,Month-to-month,Credit card,Fiber,11,72.73,0,0,no
+C00716,2024-03-18,41,Month-to-month,Credit card,DSL,9,56.52,0,1,yes
+C00717,2022-03-13,52,Month-to-month,Credit card,DSL,33,66.62,1,1,no
+C00718,2022-11-24,45,Month-to-month,Credit card,DSL,25,48.42,0,0,no
+C00719,2023-08-16,41,Month-to-month,Credit card,Fiber,16,83.76,2,0,no
+C00720,2023-05-15,,Month-to-month,Electronic check,Fiber,19,97.97,0,0,yes
+C00721,2020-06-20,63,Month-to-month,Electronic check,DSL,54,45.29,1,3,yes
+C00722,2022-09-18,18,Month-to-month,Electronic check,Fiber,27,70.20,4,1,yes
+C00723,2024-01-18,24,Month-to-month,Bank transfer,None,11,27.21,0,0,no
+C00724,2024-11-08,55,Month-to-month,Electronic check,Fiber,1,73.14,0,1,yes
+C00725,2019-12-09,36,Two year,Electronic check,None,60,15.00,1,1,no
+C00726,2020-03-08,49,One year,Credit card,DSL,57,52.22,1,0,no
+C00727,2022-05-31,41,One year,Electronic check,DSL,31,57.23,0,1,no
+C00728,2023-05-07,34,Month-to-month,Bank transfer,Fiber,19,80.15,4,0,yes
+C00729,2020-09-26,44,One year,Electronic check,Fiber,51,81.25,1,2,no
+C00730,2020-09-07,33,Two year,Bank transfer,DSL,51,60.21,1,1,no
+C00731,2024-04-05,27,Month-to-month,Electronic check,Fiber,8,78.38,3,3,no
+C00732,2021-06-19,22,One year,Electronic check,DSL,42,47.38,2,0,no
+C00733,2022-03-17,27,Two year,Bank transfer,Fiber,33,83.93,2,1,no
+C00734,2020-10-31,44,Two year,Bank transfer,DSL,50,50.86,0,1,no
+C00735,2023-09-05,51,Month-to-month,Bank transfer,DSL,15,48.61,1,0,no
+C00736,2024-06-28,35,Month-to-month,Bank transfer,None,6,15.00,0,0,no
+C00737,2024-11-14,22,Month-to-month,Electronic check,None,1,26.22,0,1,yes
+C00738,2023-05-06,44,One year,Bank transfer,DSL,19,53.28,0,1,no
+C00739,2024-03-16,57,Month-to-month,Credit card,Fiber,9,76.10,0,0,no
+C00740,2022-07-11,18,One year,Credit card,DSL,29,49.90,1,0,yes
+C00741,2021-03-28,40,Two year,Credit card,Fiber,45,79.03,1,1,no
+C00742,2024-04-01,51,Month-to-month,Bank transfer,Fiber,9,70.76,2,2,yes
+C00743,2024-11-06,64,Month-to-month,Credit card,None,1,15.45,2,1,yes
+C00744,2024-07-12,48,Month-to-month,Credit card,DSL,5,58.61,1,0,no
+C00745,2022-02-27,35,Month-to-month,Bank transfer,DSL,34,52.32,3,0,yes
+C00746,2023-07-13,52,Month-to-month,Credit card,Fiber,17,81.49,3,2,yes
+C00747,2018-12-17,22,Month-to-month,Electronic check,DSL,72,41.25,1,2,no
+C00748,2021-03-12,71,One year,Credit card,Fiber,45,66.02,0,2,no
+C00749,2023-11-18,25,Month-to-month,Bank transfer,DSL,13,61.25,2,1,no
+C00750,2021-03-21,44,Month-to-month,Bank transfer,DSL,45,60.89,1,0,no
+C00751,2024-01-23,51,Month-to-month,Electronic check,DSL,11,55.90,1,1,no
+C00752,2022-03-05,54,One year,Electronic check,None,33,26.64,1,1,no
+C00753,2023-09-05,46,Month-to-month,Bank transfer,None,15,15.72,2,0,yes
+C00754,2024-08-18,57,Month-to-month,Electronic check,DSL,4,56.23,0,2,no
+C00755,2024-01-10,60,Month-to-month,Credit card,None,11,39.10,0,0,no
+C00756,2022-09-11,41,One year,Credit card,Fiber,27,72.21,0,3,no
+C00757,2018-12-11,40,Month-to-month,Credit card,None,72,29.39,0,0,no
+C00758,2023-05-27,18,One year,Bank transfer,None,19,15.53,3,1,no
+C00759,2021-05-01,24,Month-to-month,Electronic check,DSL,44,52.51,3,1,no
+C00760,2024-05-06,23,Month-to-month,Credit card,DSL,7,31.55,1,1,yes
+C00761,2022-03-09,,Two year,Electronic check,DSL,33,47.93,1,3,no
+C00762,2022-12-13,45,Month-to-month,Credit card,None,24,15.00,0,1,no
+C00763,2024-04-17,46,Month-to-month,Electronic check,Fiber,8,87.37,1,0,no
+C00764,2019-04-24,26,Month-to-month,Bank transfer,Fiber,68,66.88,3,1,yes
+C00765,2023-10-18,49,Month-to-month,Credit card,Fiber,14,74.72,3,0,yes
+C00766,2024-07-01,32,Month-to-month,Electronic check,Fiber,6,80.79,2,2,no
+C00767,2023-04-28,62,Month-to-month,Bank transfer,DSL,20,59.27,1,0,yes
+C00768,2021-10-30,20,One year,Credit card,DSL,38,47.76,2,0,yes
+C00769,2024-03-10,23,Month-to-month,Electronic check,None,9,15.27,0,1,no
+C00770,2020-10-05,58,Two year,Credit card,DSL,50,44.29,0,0,no
+C00771,2023-09-26,33,Month-to-month,Credit card,Fiber,15,94.08,1,1,no
+C00772,2019-08-29,33,Month-to-month,Credit card,DSL,64,54.71,0,0,no
+C00773,2020-12-22,33,Two year,Credit card,DSL,48,30.20,1,1,no
+C00774,2024-10-22,40,Month-to-month,Bank transfer,Fiber,2,83.60,0,0,no
+C00775,2023-01-09,33,Month-to-month,Credit card,DSL,23,43.69,0,1,no
+C00776,2022-02-17,43,Two year,Bank transfer,Fiber,34,73.84,2,0,no
+C00777,2021-10-21,66,One year,Credit card,None,38,25.25,2,2,no
+C00778,2022-02-17,53,One year,Bank transfer,DSL,34,54.89,3,0,no
+C00779,2024-10-29,33,Month-to-month,Bank transfer,Fiber,2,81.72,3,0,yes
+C00780,2019-10-11,74,One year,Electronic check,Fiber,62,75.47,0,2,no
+C00781,2022-01-08,38,Month-to-month,Credit card,DSL,35,61.04,0,0,yes
+C00782,2024-10-10,60,Month-to-month,Electronic check,DSL,2,58.31,0,0,yes
+C00783,2021-06-13,31,Two year,Credit card,Fiber,42,87.46,1,0,no
+C00784,2021-10-08,36,One year,Bank transfer,Fiber,38,75.17,3,0,no
+C00785,2023-08-08,37,Two year,Credit card,Fiber,16,92.58,1,0,no
+C00786,2024-06-08,43,Month-to-month,Electronic check,DSL,6,49.23,1,3,no
+C00787,2020-03-18,60,Two year,Bank transfer,None,57,15.93,2,2,no
+C00788,2024-08-16,44,Month-to-month,Credit card,Fiber,4,86.15,1,0,no
+C00789,2023-01-11,35,Month-to-month,Bank transfer,DSL,23,48.67,1,0,no
+C00790,2024-02-25,20,Month-to-month,Bank transfer,Fiber,10,77.41,1,0,no
+C00791,2024-04-26,39,Month-to-month,Credit card,DSL,8,62.81,4,1,yes
+C00792,2023-03-07,44,Month-to-month,Credit card,Fiber,21,,0,0,no
+C00793,2024-05-31,60,Month-to-month,Electronic check,Fiber,7,71.70,2,0,yes
+C00794,2024-03-24,47,Month-to-month,Bank transfer,DSL,9,51.63,2,2,yes
+C00795,2018-12-11,42,Month-to-month,Credit card,Fiber,72,71.14,0,1,no
+C00796,2023-05-23,35,Month-to-month,Credit card,DSL,19,,2,0,no
+C00797,2024-09-06,30,Month-to-month,Bank transfer,DSL,3,50.65,0,0,yes
+C00798,2021-04-27,66,Two year,Electronic check,DSL,44,33.71,2,3,no
+C00799,2023-11-19,27,Month-to-month,Bank transfer,Fiber,13,75.45,1,0,yes
+C00800,2018-12-14,36,Month-to-month,Bank transfer,Fiber,72,75.13,2,1,no
+C00801,2022-10-22,21,Month-to-month,Credit card,Fiber,26,82.87,0,0,no
+C00802,2022-03-21,55,One year,Electronic check,DSL,33,54.22,0,1,no
+C00803,2020-06-06,70,One year,Bank transfer,DSL,54,44.30,2,0,no
+C00804,2024-03-09,36,Month-to-month,Credit card,Fiber,9,74.37,2,0,yes
+C00805,2018-12-12,36,Month-to-month,Electronic check,Fiber,72,73.52,1,1,yes
+C00806,2021-09-28,30,Month-to-month,Bank transfer,DSL,39,48.53,2,1,no
+C00807,2024-07-06,44,Month-to-month,Electronic check,Fiber,5,83.17,0,0,yes
+C00808,2022-12-07,40,Month-to-month,Bank transfer,Fiber,24,76.86,1,2,no
+C00809,2023-10-09,53,Month-to-month,Credit card,DSL,14,58.21,3,2,yes
+C00810,2022-01-16,23,One year,Credit card,Fiber,35,70.37,0,0,yes
+C00811,2023-12-25,26,Month-to-month,Electronic check,None,12,21.93,0,3,no
+C00812,2024-03-11,51,Month-to-month,Bank transfer,DSL,9,55.89,0,1,no
+C00813,2024-01-18,62,One year,Electronic check,DSL,11,44.40,0,0,no
+C00814,2023-03-26,72,One year,Electronic check,Fiber,21,71.14,1,1,no
+C00815,2022-12-16,54,Month-to-month,Credit card,None,24,15.00,1,2,yes
+C00816,2024-08-05,47,Month-to-month,Electronic check,DSL,4,42.16,1,2,no
+C00817,2023-08-22,19,Month-to-month,Credit card,DSL,16,51.31,2,0,no
+C00818,2019-11-24,57,Month-to-month,Bank transfer,Fiber,61,73.94,2,1,yes
+C00819,2023-11-16,43,Month-to-month,Bank transfer,Fiber,13,75.82,1,0,no
+C00820,2022-02-25,53,Month-to-month,Electronic check,DSL,34,53.86,3,3,yes
+C00821,2022-01-22,58,One year,Bank transfer,Fiber,35,67.57,2,0,no
+C00822,2024-07-22,71,Month-to-month,Bank transfer,Fiber,5,72.74,5,2,yes
+C00823,2021-06-18,52,Two year,Bank transfer,DSL,42,46.68,0,1,no
+C00824,2019-06-24,48,One year,Credit card,Fiber,66,97.08,0,0,no
+C00825,2022-12-12,26,One year,Bank transfer,DSL,24,48.15,3,0,no
+C00826,2022-04-10,55,Month-to-month,Bank transfer,Fiber,32,83.63,1,1,yes
+C00827,2024-11-14,22,Month-to-month,Electronic check,Fiber,1,65.85,1,0,no
+C00828,2021-08-10,,Month-to-month,Credit card,None,40,19.73,0,0,no
+C00829,2023-09-19,37,One year,Credit card,Fiber,15,61.98,1,1,no
+C00830,2023-02-13,28,Month-to-month,Credit card,None,22,20.61,3,0,yes
+C00831,2021-12-17,50,Month-to-month,Electronic check,None,36,22.61,0,0,no
+C00832,2024-03-09,45,Month-to-month,Bank transfer,None,9,42.55,0,0,no
+C00833,2020-10-26,31,One year,Bank transfer,DSL,50,52.81,0,0,no
+C00834,2022-03-19,62,One year,Credit card,DSL,33,62.41,1,0,no
+C00835,2023-10-12,62,Two year,Credit card,DSL,14,53.53,4,0,no
+C00836,2024-02-04,44,Month-to-month,Electronic check,Fiber,10,84.10,1,0,no
+C00837,2020-02-15,48,Two year,Credit card,DSL,58,52.11,1,0,no
+C00838,2024-09-06,60,Month-to-month,Credit card,DSL,3,64.64,0,0,no
+C00839,2024-11-06,42,Month-to-month,Credit card,None,1,20.67,1,0,no
+C00840,2022-09-23,42,One year,Electronic check,Fiber,27,79.89,3,4,no
+C00841,2020-10-08,54,Month-to-month,Electronic check,DSL,50,62.10,1,3,no
+C00842,2022-12-01,67,Month-to-month,Credit card,DSL,25,52.13,3,0,no
+C00843,2023-11-17,47,Month-to-month,Bank transfer,DSL,13,60.48,0,2,no
+C00844,2022-08-10,38,Month-to-month,Electronic check,Fiber,28,70.44,0,0,yes
+C00845,2020-06-16,42,Two year,Bank transfer,DSL,54,63.17,0,3,no
+C00846,2023-10-29,69,Month-to-month,Credit card,DSL,14,45.09,0,1,no
+C00847,2022-11-01,60,Month-to-month,Credit card,Fiber,26,70.98,0,0,no
+C00848,2021-11-20,47,One year,Credit card,Fiber,37,89.54,3,1,no
+C00849,2023-05-16,44,Month-to-month,Bank transfer,None,19,20.09,1,0,no
+C00850,2024-04-08,18,Month-to-month,Electronic check,Fiber,8,69.97,2,2,no
+C00851,2024-06-25,24,Month-to-month,Credit card,Fiber,6,80.64,2,1,no
+C00852,2024-11-14,71,Month-to-month,Electronic check,DSL,1,57.44,2,3,yes
+C00853,2024-11-08,40,Month-to-month,Credit card,Fiber,1,74.23,1,0,yes
+C00854,2020-10-27,57,Two year,Bank transfer,Fiber,50,72.76,0,0,no
+C00855,2023-05-11,35,One year,Electronic check,Fiber,19,80.72,2,1,no
+C00856,2019-12-16,60,Two year,Bank transfer,DSL,60,49.68,1,2,no
+C00857,2024-08-15,27,Month-to-month,Bank transfer,Fiber,4,85.74,0,0,yes
+C00858,2022-09-07,46,Month-to-month,Credit card,Fiber,27,74.58,1,3,no
+C00859,2021-12-11,53,Month-to-month,Credit card,DSL,36,50.15,2,0,no
+C00860,2024-10-20,43,Month-to-month,Electronic check,DSL,2,56.15,3,2,no
+C00861,2020-02-05,55,One year,Bank transfer,DSL,58,57.55,2,0,yes
+C00862,2022-10-16,39,One year,Electronic check,Fiber,26,80.33,0,0,no
+C00863,2021-04-20,43,Month-to-month,Credit card,None,44,21.43,1,0,no
+C00864,2024-11-19,33,Month-to-month,Credit card,DSL,1,55.09,0,0,yes
+C00865,2022-07-24,33,One year,Electronic check,DSL,29,52.65,1,1,no
+C00866,2019-01-05,57,Two year,Credit card,Fiber,71,98.12,0,3,no
+C00867,2022-03-20,33,Month-to-month,Credit card,Fiber,33,69.63,3,0,yes
+C00868,2019-07-28,36,One year,Electronic check,DSL,65,41.23,1,2,no
+C00869,2018-12-27,79,Month-to-month,Electronic check,Fiber,72,94.74,2,0,no
+C00870,2024-09-20,53,Month-to-month,Bank transfer,None,3,,1,0,no
+C00871,2024-11-03,36,Month-to-month,Bank transfer,DSL,1,50.98,1,0,no
+C00872,2021-08-04,53,One year,Electronic check,None,40,15.00,2,1,yes
+C00873,2023-04-18,25,One year,Credit card,Fiber,20,58.29,0,1,no
+C00874,2020-07-14,77,Month-to-month,Bank transfer,DSL,53,57.83,0,0,no
+C00875,2021-08-29,59,One year,Electronic check,Fiber,40,72.05,2,0,no
+C00876,2021-07-17,78,One year,Credit card,Fiber,41,66.80,1,0,no
+C00877,2024-06-13,27,Month-to-month,Credit card,Fiber,6,85.89,0,2,yes
+C00878,2021-03-25,41,Two year,Bank transfer,None,45,31.46,1,1,no
+C00879,2020-01-16,,Month-to-month,Credit card,None,59,15.02,1,0,no
+C00880,2024-07-02,41,Month-to-month,Bank transfer,DSL,6,33.85,1,1,no
+C00881,2023-01-08,48,Month-to-month,Credit card,None,23,25.99,2,0,no
+C00882,2022-04-08,63,Month-to-month,Bank transfer,Fiber,32,74.45,1,2,yes
+C00883,2023-11-28,46,Month-to-month,Electronic check,DSL,13,56.84,1,1,no
+C00884,2023-11-18,47,Month-to-month,Bank transfer,DSL,13,50.91,0,1,no
+C00885,2022-05-19,66,One year,Credit card,DSL,31,61.77,0,0,no
+C00886,2024-11-06,32,Month-to-month,Bank transfer,DSL,1,43.89,1,1,yes
+C00887,2020-10-26,58,Two year,Credit card,Fiber,50,79.93,1,1,no
+C00888,2024-07-23,40,Month-to-month,Credit card,Fiber,5,74.75,0,0,no
+C00889,2023-08-16,56,Month-to-month,Electronic check,DSL,16,42.62,1,2,no
+C00890,2023-11-24,29,Month-to-month,Credit card,None,13,31.27,0,1,yes
+C00891,2021-07-08,67,Month-to-month,Electronic check,Fiber,41,69.57,3,1,yes
+C00892,2023-09-05,28,Month-to-month,Electronic check,DSL,15,42.51,1,3,yes
+C00893,2021-10-13,35,Month-to-month,Bank transfer,None,38,37.12,1,1,no
+C00894,2023-10-19,29,Month-to-month,Bank transfer,DSL,14,50.12,1,0,yes
+C00895,2024-03-01,84,Month-to-month,Credit card,Fiber,10,74.15,1,0,yes
+C00896,2022-02-22,40,One year,Electronic check,Fiber,34,85.34,1,1,yes
+C00897,2022-09-13,52,One year,Credit card,None,27,,0,0,no
+C00898,2020-06-17,61,One year,Electronic check,DSL,54,50.45,0,1,no
+C00899,2024-10-20,33,Month-to-month,Electronic check,DSL,2,68.54,1,0,yes
+C00900,2021-11-10,32,Two year,Bank transfer,Fiber,37,99.84,0,0,no
+C00901,2019-10-21,47,Month-to-month,Credit card,Fiber,62,73.73,0,0,no
+C00902,2023-02-06,49,Month-to-month,Bank transfer,DSL,22,38.30,1,0,yes
+C00903,2023-07-14,52,One year,Electronic check,Fiber,17,85.16,3,1,yes
+C00904,2021-12-14,46,One year,Bank transfer,Fiber,36,68.91,0,0,no
+C00905,2024-10-25,,Month-to-month,Bank transfer,Fiber,2,,2,0,no
+C00906,2024-07-11,37,Month-to-month,Credit card,DSL,5,46.10,1,0,yes
+C00907,2023-06-18,54,Month-to-month,Bank transfer,None,18,16.42,2,0,no
+C00908,2020-06-05,53,Two year,Bank transfer,DSL,54,56.92,1,1,no
+C00909,2020-03-12,29,Two year,Electronic check,DSL,57,61.09,0,1,no
+C00910,2022-08-30,22,Month-to-month,Bank transfer,Fiber,28,60.08,0,0,no
+C00911,2020-01-11,,Two year,Bank transfer,DSL,59,61.03,1,0,no
+C00912,2021-10-31,40,One year,Bank transfer,DSL,38,43.76,2,1,no
+C00913,2020-01-31,34,Two year,Electronic check,None,59,15.00,1,2,no
+C00914,2021-08-27,43,One year,Credit card,Fiber,40,80.22,3,0,no
+C00915,2021-03-12,49,Month-to-month,Electronic check,Fiber,45,74.64,1,1,yes
+C00916,2023-11-24,20,Month-to-month,Electronic check,None,13,27.72,3,1,yes
+C00917,2022-05-25,43,Month-to-month,Credit card,DSL,31,60.86,3,0,yes
+C00918,2022-08-21,46,Month-to-month,Bank transfer,DSL,28,,1,0,yes
+C00919,2021-04-24,40,Two year,Bank transfer,DSL,44,44.38,1,0,no
+C00920,2024-01-26,21,One year,Credit card,DSL,11,53.58,1,1,yes
+C00921,2023-02-18,19,Month-to-month,Electronic check,None,22,26.64,0,2,no
+C00922,2024-03-26,33,Month-to-month,Credit card,Fiber,9,78.43,0,1,no
+C00923,2023-01-30,29,Month-to-month,Bank transfer,None,23,25.24,1,0,yes
+C00924,2023-02-08,44,One year,Electronic check,DSL,22,64.67,1,0,no
+C00925,2021-03-06,65,One year,Electronic check,DSL,45,48.50,2,0,no
+C00926,2020-12-18,51,Month-to-month,Bank transfer,DSL,48,45.39,4,0,yes
+C00927,2019-05-24,27,Two year,Credit card,DSL,67,41.05,0,0,no
+C00928,2024-03-16,61,Month-to-month,Electronic check,DSL,9,55.21,1,1,no
+C00929,2019-03-31,50,Two year,Credit card,DSL,69,57.73,0,0,no
+C00930,2021-03-31,34,Two year,Bank transfer,None,45,44.61,1,0,no
+C00931,2022-02-05,19,Two year,Credit card,Fiber,34,94.35,3,0,no
+C00932,2021-08-06,54,Two year,Electronic check,None,40,32.25,0,0,no
+C00933,2023-02-23,48,Month-to-month,Electronic check,Fiber,22,74.17,0,1,no
+C00934,2024-02-05,62,Month-to-month,Bank transfer,DSL,10,57.32,0,0,no
+C00935,2022-05-21,40,Month-to-month,Credit card,DSL,31,59.68,2,0,no
+C00936,2024-11-23,69,Month-to-month,Bank transfer,Fiber,1,79.43,2,0,yes
+C00937,2021-07-23,32,One year,Credit card,Fiber,41,86.56,1,1,no
+C00938,2020-07-19,34,One year,Electronic check,DSL,53,36.39,0,1,no
+C00939,2022-07-16,37,One year,Electronic check,DSL,29,52.08,1,1,no
+C00940,2024-07-16,51,Month-to-month,Electronic check,DSL,5,36.69,1,0,yes
+C00941,2021-10-11,51,Month-to-month,Bank transfer,None,38,19.23,3,0,no
+C00942,2020-02-08,37,Two year,Bank transfer,DSL,58,54.07,1,1,no
+C00943,2024-10-26,36,Month-to-month,Electronic check,Fiber,2,80.54,0,1,yes
+C00944,2022-07-16,36,Month-to-month,Electronic check,DSL,29,57.94,2,0,no
+C00945,2022-03-31,31,Two year,Electronic check,Fiber,33,75.38,1,2,no
+C00946,2024-06-19,52,Month-to-month,Bank transfer,Fiber,6,59.60,0,0,no
+C00947,2023-07-01,55,Month-to-month,Credit card,Fiber,18,72.94,0,0,no
+C00948,2019-08-24,49,Two year,Electronic check,Fiber,64,83.80,0,3,no
+C00949,2022-04-27,34,Two year,Bank transfer,DSL,32,67.20,0,0,no
+C00950,2022-02-21,40,One year,Credit card,Fiber,34,86.63,0,0,no
+C00951,2023-07-26,53,Month-to-month,Credit card,Fiber,17,69.55,2,0,no
+C00952,2022-02-17,,Two year,Electronic check,DSL,34,51.25,4,1,no
+C00953,2020-03-29,61,Two year,Electronic check,DSL,57,51.40,2,3,no
+C00954,2023-08-23,42,Month-to-month,Electronic check,Fiber,16,70.18,2,0,no
+C00955,2021-08-11,37,Month-to-month,Bank transfer,Fiber,40,92.49,0,0,no
+C00956,2024-11-23,36,Month-to-month,Electronic check,None,1,26.09,1,2,no
+C00957,2024-11-07,41,Month-to-month,Credit card,None,1,22.99,3,0,yes
+C00958,2021-06-18,53,One year,Bank transfer,DSL,42,47.52,1,0,no
+C00959,2024-05-10,49,Month-to-month,Electronic check,Fiber,7,75.44,1,0,yes
+C00960,2021-10-09,60,One year,Electronic check,Fiber,38,74.67,0,0,no
+C00961,2022-04-14,25,One year,Bank transfer,None,32,15.00,2,1,no
+C00962,2024-08-22,57,Month-to-month,Electronic check,Fiber,4,72.90,0,0,no
+C00963,2023-03-16,38,One year,Bank transfer,Fiber,21,74.51,2,0,no
+C00964,2024-03-07,38,Month-to-month,Bank transfer,Fiber,9,83.29,1,1,yes
+C00965,2023-12-27,,Month-to-month,Electronic check,DSL,12,55.04,2,1,yes
+C00966,2023-04-26,40,One year,Electronic check,Fiber,20,91.51,0,1,no
+C00967,2021-09-09,47,One year,Bank transfer,None,39,20.17,4,0,no
+C00968,2021-10-14,72,One year,Bank transfer,Fiber,38,78.08,3,1,no
+C00969,2021-02-24,64,One year,Credit card,DSL,46,46.13,1,0,no
+C00970,2020-10-27,26,Two year,Electronic check,DSL,50,55.56,2,1,yes
+C00971,2021-03-29,56,Month-to-month,Credit card,DSL,45,55.16,0,0,no
+C00972,2022-10-15,35,Month-to-month,Electronic check,Fiber,26,80.36,2,0,yes
+C00973,2024-09-12,39,Month-to-month,Credit card,DSL,3,61.90,1,0,no
+C00974,2019-03-02,30,Month-to-month,Electronic check,Fiber,70,70.07,3,0,yes
+C00975,2020-12-17,45,Two year,Bank transfer,Fiber,48,79.89,0,1,no
+C00976,2021-09-01,28,Month-to-month,Bank transfer,Fiber,40,82.61,3,1,yes
+C00977,2022-12-21,36,One year,Credit card,DSL,24,58.97,2,1,no
+C00978,2024-01-08,18,Month-to-month,Bank transfer,None,11,34.27,0,1,no
+C00979,2024-08-31,56,Month-to-month,Credit card,Fiber,4,80.32,2,0,no
+C00980,2020-08-23,39,Month-to-month,Credit card,DSL,52,47.10,0,0,no
+C00981,2019-07-31,58,Two year,Bank transfer,DSL,65,59.96,2,0,no
+C00982,2024-06-14,39,Month-to-month,Credit card,Fiber,6,75.01,1,0,no
+C00983,2022-10-11,60,One year,Bank transfer,None,26,31.45,1,0,no
+C00984,2024-11-12,28,Month-to-month,Electronic check,Fiber,1,73.51,1,2,yes
+C00985,2021-11-07,49,Month-to-month,Electronic check,DSL,37,36.94,1,1,no
+C00986,2024-08-22,49,Month-to-month,Electronic check,DSL,4,49.83,0,0,yes
+C00987,2024-04-20,56,Month-to-month,Credit card,DSL,8,66.69,1,0,yes
+C00988,2022-11-25,62,Month-to-month,Electronic check,Fiber,25,71.87,1,1,no
+C00989,2020-01-07,27,Month-to-month,Credit card,None,59,30.57,1,0,no
+C00990,2022-08-06,55,Month-to-month,Bank transfer,Fiber,28,55.92,0,0,yes
+C00991,2023-06-23,47,Month-to-month,Electronic check,Fiber,18,99.26,1,2,yes
+C00992,2022-10-29,33,Two year,Electronic check,None,26,27.72,0,1,no
+C00993,2024-11-13,53,Month-to-month,Electronic check,DSL,1,50.96,2,2,yes
+C00994,2023-09-04,48,Month-to-month,Electronic check,DSL,15,53.73,4,3,yes
+C00995,2023-06-29,48,Month-to-month,Bank transfer,DSL,18,60.12,3,0,no
+C00996,2021-11-15,68,Two year,Credit card,Fiber,37,80.69,0,0,no
+C00997,2024-10-09,48,Month-to-month,Bank transfer,None,2,24.55,0,0,no
+C00998,2021-02-07,24,Two year,Electronic check,Fiber,46,80.38,0,1,no
+C00999,2020-02-17,45,Month-to-month,Electronic check,Fiber,58,99.58,1,1,no
+C01000,2024-10-24,55,Month-to-month,Bank transfer,Fiber,2,68.79,2,0,yes
+C01001,2023-12-27,,Month-to-month,Bank transfer,Fiber,12,69.41,2,0,no
+C01002,2019-06-26,57,Month-to-month,Credit card,DSL,66,41.48,2,1,no
+C01003,2022-10-15,19,One year,Electronic check,Fiber,26,,2,2,yes
+C01004,2024-05-10,18,Month-to-month,Electronic check,DSL,7,47.87,0,3,yes
+C01005,2024-08-28,36,Month-to-month,Bank transfer,None,4,27.66,0,0,no
+C01006,2024-10-16,41,Month-to-month,Bank transfer,Fiber,2,73.39,2,1,yes
+C01007,2023-12-31,45,Month-to-month,Electronic check,DSL,12,62.67,2,1,yes
+C01008,2024-08-14,,Month-to-month,Electronic check,Fiber,4,79.42,2,0,yes
+C01009,2021-05-23,18,Two year,Electronic check,None,43,24.01,2,1,yes
+C01010,2023-09-13,60,Two year,Credit card,Fiber,15,75.13,0,0,no
+C01011,2023-03-19,42,Month-to-month,Bank transfer,Fiber,21,90.74,1,0,no
+C01012,2021-05-19,49,Month-to-month,Credit card,None,43,22.04,3,1,no
+C01013,2021-01-22,53,One year,Electronic check,Fiber,47,83.75,0,1,yes
+C01014,2023-07-14,60,Month-to-month,Electronic check,None,17,22.16,3,0,no
+C01015,2022-03-20,64,Two year,Credit card,Fiber,33,94.10,2,0,no
+C01016,2024-11-25,42,Month-to-month,Credit card,DSL,1,42.48,2,0,no
+C01017,2018-12-22,41,Two year,Bank transfer,Fiber,72,84.87,1,0,no
+C01018,2023-03-11,40,One year,Electronic check,Fiber,21,79.62,1,4,no
+C01019,2024-04-29,50,One year,Credit card,DSL,8,55.54,1,1,yes
+C01020,2023-07-21,50,Month-to-month,Electronic check,DSL,17,51.99,1,0,no
+C01021,2023-07-17,49,Month-to-month,Electronic check,Fiber,17,85.30,2,2,yes
+C01022,2022-04-30,,One year,Credit card,Fiber,32,75.52,2,0,yes
+C01023,2024-04-17,45,Month-to-month,Electronic check,DSL,8,47.43,1,0,yes
+C01024,2019-09-19,49,Month-to-month,Credit card,None,63,,0,3,no
+C01025,2024-07-15,31,Month-to-month,Bank transfer,Fiber,5,88.47,2,0,yes
+C01026,2021-05-11,55,Two year,Credit card,Fiber,43,84.12,1,0,no
+C01027,2023-05-29,28,One year,Electronic check,Fiber,19,91.16,2,0,no
+C01028,2021-01-16,62,Two year,Bank transfer,DSL,47,53.44,1,0,no
+C01029,2022-08-19,65,Month-to-month,Bank transfer,Fiber,28,88.54,2,0,yes
+C01030,2021-06-22,54,Month-to-month,Bank transfer,None,42,42.82,0,1,no
+C01031,2023-09-21,18,Month-to-month,Credit card,DSL,15,60.96,0,0,yes
+C01032,2023-03-22,30,One year,Credit card,Fiber,21,74.91,5,1,no
+C01033,2020-12-23,61,Two year,Credit card,Fiber,48,70.13,2,0,no
+C01034,2024-11-05,54,Month-to-month,Bank transfer,None,1,26.61,1,0,no
+C01035,2020-09-18,30,Two year,Credit card,DSL,51,49.12,0,0,no
+C01036,2021-02-06,68,One year,Electronic check,Fiber,46,78.41,2,0,no
+C01037,2022-09-25,55,Two year,Bank transfer,None,27,35.38,1,0,no
+C01038,2023-08-17,32,Month-to-month,Bank transfer,Fiber,16,89.02,2,0,yes
+C01039,2020-01-11,51,One year,Credit card,Fiber,59,86.28,0,0,no
+C01040,2023-11-07,30,Month-to-month,Credit card,Fiber,13,82.63,0,0,no
+C01041,2023-10-31,38,Month-to-month,Electronic check,Fiber,14,81.06,0,2,no
+C01042,2021-11-11,37,Two year,Bank transfer,DSL,37,46.92,0,2,no
+C01043,2021-05-29,38,Two year,Electronic check,None,43,30.89,3,0,yes
+C01044,2023-01-27,47,One year,Credit card,DSL,23,46.55,0,1,no
+C01045,2024-02-24,57,Month-to-month,Credit card,Fiber,10,81.64,2,0,yes
+C01046,2024-08-14,42,Month-to-month,Bank transfer,DSL,4,55.10,2,0,no
+C01047,2023-11-18,21,One year,Electronic check,None,13,20.21,3,2,no
+C01048,2021-08-08,34,One year,Bank transfer,None,40,18.50,0,0,no
+C01049,2020-11-19,62,Month-to-month,Credit card,None,49,24.41,0,1,no
+C01050,2023-04-11,52,Month-to-month,Electronic check,DSL,20,50.93,1,1,yes
+C01051,2022-03-01,,One year,Bank transfer,Fiber,34,77.36,1,0,no
+C01052,2024-03-17,44,Month-to-month,Bank transfer,None,9,27.10,1,0,no
+C01053,2018-12-22,55,Month-to-month,Credit card,Fiber,72,81.64,1,0,no
+C01054,2023-10-21,45,One year,Electronic check,DSL,14,47.24,0,1,yes
+C01055,2024-06-01,31,Month-to-month,Credit card,Fiber,7,84.23,1,0,yes
+C01056,2020-05-28,42,Two year,Bank transfer,None,55,28.59,4,1,no
+C01057,2022-07-09,62,One year,Bank transfer,Fiber,29,87.69,3,1,no
+C01058,2023-11-24,32,Two year,Bank transfer,DSL,13,58.04,3,0,no
+C01059,2021-03-27,26,Two year,Credit card,None,45,34.76,1,1,no
+C01060,2022-03-12,31,Month-to-month,Electronic check,None,33,32.15,3,1,yes
+C01061,2020-01-15,29,Two year,Bank transfer,DSL,59,46.90,0,0,no
+C01062,2021-08-07,65,Two year,Bank transfer,Fiber,40,71.00,1,0,no
+C01063,2020-01-19,54,Two year,Credit card,DSL,59,62.37,0,0,no
+C01064,2024-09-10,54,Month-to-month,Credit card,DSL,3,45.66,2,1,no
+C01065,2024-11-15,30,Month-to-month,Bank transfer,Fiber,1,87.70,3,0,yes
+C01066,2021-03-07,35,One year,Bank transfer,DSL,45,38.14,0,2,no
+C01067,2023-03-27,58,Month-to-month,Credit card,Fiber,21,82.63,0,1,no
+C01068,2024-08-28,52,Month-to-month,Credit card,DSL,4,51.37,2,1,yes
+C01069,2024-05-27,42,Month-to-month,Credit card,Fiber,7,79.59,1,0,yes
+C01070,2023-04-23,22,Month-to-month,Bank transfer,Fiber,20,80.80,2,0,yes
+C01071,2024-09-23,29,Month-to-month,Bank transfer,DSL,3,,2,2,yes
+C01072,2023-11-09,45,Month-to-month,Credit card,Fiber,13,78.08,0,1,no
+C01073,2020-11-25,18,One year,Credit card,Fiber,49,87.82,1,0,no
+C01074,2019-08-29,40,Two year,Bank transfer,DSL,64,43.62,3,0,no
+C01075,2024-07-07,66,Month-to-month,Electronic check,None,5,15.97,1,0,no
+C01076,2020-07-25,49,Two year,Electronic check,None,53,34.48,2,0,no
+C01077,2022-01-04,50,One year,Credit card,Fiber,35,60.84,3,1,no
+C01078,2023-10-07,18,Month-to-month,Electronic check,None,14,38.19,0,2,no
+C01079,2022-01-06,56,One year,Electronic check,Fiber,35,77.52,2,0,yes
+C01080,2020-07-25,,One year,Electronic check,Fiber,53,73.09,0,3,no
+C01081,2021-11-17,38,Two year,Electronic check,Fiber,37,75.44,0,3,no
+C01082,2022-01-28,53,Two year,Electronic check,DSL,35,58.06,0,0,no
+C01083,2024-02-16,36,Month-to-month,Credit card,DSL,10,37.97,0,1,no
+C01084,2021-10-20,38,One year,Credit card,None,38,24.43,2,0,no
+C01085,2024-04-05,54,Month-to-month,Bank transfer,DSL,8,48.92,0,1,no
+C01086,2024-01-22,55,Month-to-month,Electronic check,Fiber,11,95.90,3,1,yes
+C01087,2024-03-01,47,Month-to-month,Electronic check,DSL,10,61.89,1,2,yes
+C01088,2024-11-21,33,Month-to-month,Electronic check,DSL,1,47.47,0,0,yes
+C01089,2021-06-18,23,One year,Electronic check,DSL,42,40.00,1,2,no
+C01090,2022-11-08,49,One year,Electronic check,Fiber,25,74.80,2,0,no
+C01091,2022-08-05,23,Two year,Bank transfer,None,28,32.39,1,0,no
+C01092,2023-10-17,60,Month-to-month,Electronic check,DSL,14,30.83,3,1,no
+C01093,2024-07-22,28,Month-to-month,Electronic check,Fiber,5,87.80,0,1,yes
+C01094,2022-11-11,55,One year,Bank transfer,DSL,25,58.54,1,0,no
+C01095,2021-12-16,30,Month-to-month,Electronic check,DSL,36,59.70,0,2,no
+C01096,2022-12-21,51,Month-to-month,Electronic check,DSL,24,49.35,3,1,yes
+C01097,2023-12-06,62,Month-to-month,Electronic check,Fiber,12,72.46,3,0,yes
+C01098,2023-09-25,58,Month-to-month,Electronic check,DSL,15,49.22,1,0,no
+C01099,2022-01-30,18,Month-to-month,Electronic check,Fiber,35,81.91,3,0,yes
+C01100,2024-11-19,69,Month-to-month,Credit card,DSL,1,52.89,0,1,no
+C01101,2021-01-14,38,Two year,Bank transfer,DSL,47,50.14,0,0,no
+C01102,2023-11-27,33,Month-to-month,Bank transfer,DSL,13,49.11,1,0,no
+C01103,2023-07-26,57,Month-to-month,Credit card,Fiber,17,68.52,0,0,no
+C01104,2023-03-06,58,One year,Credit card,DSL,21,55.26,1,0,no
+C01105,2023-10-10,40,Month-to-month,Credit card,Fiber,14,81.33,1,1,no
+C01106,2024-08-29,41,One year,Electronic check,Fiber,4,88.06,4,2,no
+C01107,2021-11-28,47,Month-to-month,Electronic check,Fiber,37,97.97,2,0,no
+C01108,2024-11-24,38,Month-to-month,Bank transfer,None,1,28.11,2,0,yes
+C01109,2024-07-22,42,Month-to-month,Electronic check,Fiber,5,88.95,0,0,yes
+C01110,2024-02-07,51,Month-to-month,Credit card,DSL,10,61.21,0,1,no
+C01111,2024-08-07,49,Month-to-month,Electronic check,None,4,18.21,1,2,yes
+C01112,2023-10-05,47,Month-to-month,Bank transfer,DSL,14,61.99,1,1,no
+C01113,2023-01-28,43,Month-to-month,Credit card,Fiber,23,,0,0,no
+C01114,2023-08-28,,Month-to-month,Electronic check,DSL,16,48.98,2,2,no
+C01115,2021-09-05,33,Two year,Credit card,DSL,39,57.65,0,0,no
+C01116,2022-09-19,35,One year,Electronic check,DSL,27,49.53,2,3,no
+C01117,2022-10-09,56,Month-to-month,Bank transfer,DSL,26,57.87,2,0,yes
+C01118,2021-08-20,54,Month-to-month,Electronic check,Fiber,40,93.15,0,0,yes
+C01119,2023-09-14,18,Month-to-month,Credit card,DSL,15,68.15,1,0,yes
+C01120,2023-05-21,,Month-to-month,Electronic check,Fiber,19,67.39,0,2,no
+C01121,2024-10-29,40,Month-to-month,Electronic check,DSL,2,34.50,1,1,no
+C01122,2024-01-08,50,Month-to-month,Electronic check,Fiber,11,75.17,3,0,yes
+C01123,2022-03-01,41,One year,Bank transfer,DSL,34,37.92,1,0,no
+C01124,2021-09-26,46,One year,Electronic check,DSL,39,37.41,0,1,no
+C01125,2020-09-19,32,Two year,Credit card,None,51,39.30,1,0,no
+C01126,2020-10-22,42,One year,Electronic check,Fiber,50,84.15,2,1,no
+C01127,2021-10-12,35,One year,Credit card,DSL,38,39.97,0,0,no
+C01128,2019-04-17,29,Two year,Credit card,None,68,22.08,0,0,no
+C01129,2023-04-02,67,Month-to-month,Bank transfer,Fiber,21,82.05,2,0,no
+C01130,2024-06-30,55,Month-to-month,Bank transfer,Fiber,6,69.72,0,0,yes
+C01131,2022-11-11,47,One year,Bank transfer,Fiber,25,59.93,3,0,no
+C01132,2022-09-09,47,Month-to-month,Electronic check,DSL,27,54.26,2,0,yes
+C01133,2024-02-18,60,One year,Bank transfer,DSL,10,65.58,4,0,no
+C01134,2024-11-07,45,Month-to-month,Bank transfer,Fiber,1,91.18,1,0,no
+C01135,2024-09-29,43,Month-to-month,Electronic check,DSL,3,51.18,3,0,yes
+C01136,2020-08-14,67,One year,Credit card,DSL,52,45.48,0,2,no
+C01137,2024-08-22,43,Month-to-month,Credit card,None,4,18.35,1,0,no
+C01138,2023-07-25,46,One year,Credit card,Fiber,17,75.66,1,0,no
+C01139,2022-01-26,46,Month-to-month,Bank transfer,None,35,30.99,1,1,no
+C01140,2023-03-17,20,Month-to-month,Credit card,DSL,21,39.18,2,2,no
+C01141,2024-07-09,23,Month-to-month,Bank transfer,Fiber,5,78.46,2,2,no
+C01142,2024-04-11,53,Month-to-month,Credit card,None,8,25.27,1,1,no
+C01143,2024-11-12,29,Month-to-month,Credit card,Fiber,1,77.56,1,1,no
+C01144,2024-05-25,55,Month-to-month,Electronic check,None,7,18.91,1,2,yes
+C01145,2024-11-23,56,Month-to-month,Electronic check,Fiber,1,80.71,1,1,yes
+C01146,2021-04-22,61,Month-to-month,Bank transfer,DSL,44,43.04,0,0,no
+C01147,2023-05-31,48,Month-to-month,Bank transfer,Fiber,19,71.11,0,0,yes
+C01148,2021-03-19,29,One year,Bank transfer,Fiber,45,84.43,1,1,no
+C01149,2023-04-01,18,Month-to-month,Electronic check,DSL,21,39.21,1,0,no
+C01150,2024-05-16,18,Month-to-month,Credit card,Fiber,7,84.96,0,0,yes
+C01151,2023-01-26,27,One year,Electronic check,Fiber,23,79.58,0,0,yes
+C01152,2024-09-17,36,Month-to-month,Bank transfer,Fiber,3,93.67,0,0,yes
+C01153,2024-07-01,18,Month-to-month,Credit card,None,6,20.21,0,0,yes
+C01154,2023-10-12,39,Month-to-month,Electronic check,DSL,14,67.34,0,0,no
+C01155,2019-08-20,51,One year,Electronic check,Fiber,64,,1,1,no
+C01156,2024-03-12,47,One year,Electronic check,Fiber,9,84.51,1,0,no
+C01157,2022-09-06,,Month-to-month,Credit card,Fiber,27,76.62,0,0,no
+C01158,2020-10-05,78,One year,Electronic check,DSL,50,59.75,4,1,no
+C01159,2020-07-25,43,Month-to-month,Electronic check,DSL,53,47.59,2,0,no
+C01160,2020-08-06,40,Two year,Credit card,None,52,15.00,1,0,no
+C01161,2024-11-08,61,Month-to-month,Credit card,DSL,1,48.19,0,1,no
+C01162,2024-07-22,53,Month-to-month,Electronic check,Fiber,5,78.76,0,3,no
+C01163,2022-04-11,42,One year,Electronic check,DSL,32,43.85,0,1,no
+C01164,2024-02-15,42,Month-to-month,Credit card,DSL,10,46.02,4,1,yes
+C01165,2023-09-04,35,One year,Credit card,None,15,15.00,1,1,no
+C01166,2024-10-24,18,Month-to-month,Credit card,Fiber,2,82.47,2,0,yes
+C01167,2019-07-12,22,Two year,Electronic check,None,65,15.00,0,3,no
+C01168,2023-07-06,41,Month-to-month,Credit card,Fiber,17,74.05,0,0,no
+C01169,2024-11-28,58,Month-to-month,Electronic check,Fiber,1,63.05,3,0,yes
+C01170,2022-10-29,34,Month-to-month,Electronic check,DSL,26,51.06,1,0,no
+C01171,2024-02-03,59,Month-to-month,Electronic check,DSL,10,66.24,2,2,yes
+C01172,2022-04-01,29,One year,Credit card,Fiber,33,71.99,1,0,no
+C01173,2024-11-07,32,Month-to-month,Bank transfer,DSL,1,59.92,3,0,yes
+C01174,2021-02-16,18,One year,Credit card,None,46,21.83,1,1,no
+C01175,2022-01-09,30,Two year,Credit card,None,35,27.56,0,2,no
+C01176,2024-08-26,55,Month-to-month,Credit card,None,4,22.74,0,1,yes
+C01177,2021-12-28,39,Two year,Electronic check,Fiber,36,81.64,0,0,no
+C01178,2024-04-17,66,Month-to-month,Electronic check,Fiber,8,76.50,1,1,yes
+C01179,2024-02-06,44,Month-to-month,Credit card,Fiber,10,92.17,0,0,no
+C01180,2022-04-22,53,Month-to-month,Bank transfer,DSL,32,36.74,2,0,no
+C01181,2020-02-11,62,Two year,Electronic check,Fiber,58,79.73,3,2,no
+C01182,2021-10-01,20,Month-to-month,Electronic check,None,39,26.30,1,1,no
+C01183,2022-11-09,50,Month-to-month,Electronic check,None,25,22.90,0,1,no
+C01184,2024-11-22,51,Month-to-month,Credit card,DSL,1,40.16,1,0,no
+C01185,2024-06-04,46,Month-to-month,Credit card,Fiber,6,67.50,3,1,yes
+C01186,2021-10-08,62,Month-to-month,Electronic check,Fiber,38,78.51,2,0,yes
+C01187,2023-06-26,35,Month-to-month,Electronic check,None,18,29.11,3,0,no
+C01188,2024-05-26,46,Month-to-month,Bank transfer,DSL,7,57.95,2,0,no
+C01189,2024-06-19,22,One year,Credit card,DSL,6,51.91,1,1,no
+C01190,2022-09-06,30,Two year,Electronic check,Fiber,27,79.05,1,1,no
+C01191,2024-03-22,63,Month-to-month,Bank transfer,Fiber,9,93.85,0,0,yes
+C01192,2023-06-17,60,One year,Electronic check,DSL,18,50.41,2,3,no
+C01193,2024-06-22,33,One year,Bank transfer,DSL,6,50.06,1,0,no
+C01194,2021-11-09,61,Two year,Electronic check,Fiber,37,93.68,2,1,no
+C01195,2021-04-09,18,Two year,Credit card,None,44,33.56,0,1,no
+C01196,2024-07-28,,Month-to-month,Credit card,DSL,5,57.77,0,0,no
+C01197,2023-08-21,52,Month-to-month,Electronic check,Fiber,16,77.75,0,0,no
+C01198,2020-08-01,59,Two year,Bank transfer,Fiber,53,65.01,3,0,no
+C01199,2024-08-09,55,Month-to-month,Bank transfer,Fiber,4,88.40,3,0,no
+C01200,2023-12-04,35,Month-to-month,Credit card,None,12,16.18,1,0,no
